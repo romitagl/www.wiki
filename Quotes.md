@@ -1,17 +1,29 @@
 ## Developer Facts
 
-- A clever person solves a problem. A wise person avoids it. - Albert Einstein
+> A clever person solves a problem. A wise person avoids it. - Albert Einstein
+
 > Everything should be made as simple as possible, but no simpler. - Albert Einstein
+
 > Premature optimisation is the root of all evil. - Donald Knuth
+
 > Premature abstraction is probably worse than premature optimization.
+
 > Measure twice, cut once. - John Florio
+
 > We learn nothing from being right. - Elizabeth Bibesco
+
 > There is nothing more uncommon than common sense. – Frank Lloyd Wright
+
 > A little copying is better than a little dependency. - [Go Proverbs from @rob_pike](https://dev.to/chenge/go-proverbs-from-robpike-34gl)
+
 > Done Is Better Than Perfect.
+
 > By failing to prepare; you are preparing to fail.
+
 > Have patience; all things are difficult before they become easy.
+
 > Rare things become common at scale
+
 > Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps.
 
 Keep it simple. 

@@ -38,9 +38,29 @@ Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when
     The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.
     — Tom Cargill, Bell Labs
 
-Pareto principle:
+- Pareto principle:
 
-> 80% of a piece of software can be written in 20% of the total allocated time. Conversely, the hardest 20% of the code takes 80% of the time. 
+> 80% of a piece of software can be written in 20% of the total allocated time. Conversely, the hardest 20% of the code takes 80% of the time.
+
+- Parkinson’s law 
+> Work expands to fill the available time.
+
+- Cunningham’s law
+> The best way to get the right answer on the internet is not to ask a question, but to post the wrong answer.
+
+-  Zawinski’s Law 
+> Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones that can.
+
+- Price's law
+> In any group, 50% of the work is done by the square root number of people.
+> For example:
+> If you have 10 engineers, half the output can be attributed to 3 of them.
+> Out of 100 engineers, 10 will generate an output similar to that of the other 90.
+
+- Ringelmann effect
+> The tendency for individual members of a group to become increasingly less productive as the size of their group increases.
+
+
 
 ## Life
 

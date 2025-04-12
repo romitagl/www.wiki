@@ -45,6 +45,12 @@ Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when
 - Parkinson’s law 
 > Work expands to fill the available time.
 
+- Conway’s law
+> Organizations produce designs which are copies of the communication structures of these organizations.
+
+- Hyrum’s Law
+> With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody.
+
 - Cunningham’s law
 > The best way to get the right answer on the internet is not to ask a question, but to post the wrong answer.
 

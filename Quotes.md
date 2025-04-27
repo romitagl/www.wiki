@@ -1,132 +1,118 @@
 ## Developer Facts
 
-> A clever person solves a problem. A wise person avoids it. - Albert Einstein
+> A clever person solves a problem. A wise person avoids it. - Albert Einstein #wisdom #problemsolving
 
-> Everything should be made as simple as possible, but no simpler. - Albert Einstein
+> Everything should be made as simple as possible, but no simpler. - Albert Einstein #simplicity #wisdom
 
-> Premature optimisation is the root of all evil. - Donald Knuth
+> Premature optimisation is the root of all evil. - Donald Knuth #programming #optimization
 
-> Premature abstraction is probably worse than premature optimization.
+> Premature abstraction is probably worse than premature optimization. #programming #abstraction
 
-> Measure twice, cut once. - John Florio
+> Measure twice, cut once. - John Florio #planning #wisdom
 
-> We learn nothing from being right. - Elizabeth Bibesco
+> We learn nothing from being right. - Elizabeth Bibesco #learning #mistakes
 
-> There is nothing more uncommon than common sense. – Frank Lloyd Wright
+> There is nothing more uncommon than common sense. – Frank Lloyd Wright #commonsense #wisdom
 
-> A little copying is better than a little dependency. - [Go Proverbs from @rob_pike](https://dev.to/chenge/go-proverbs-from-robpike-34gl)
+> A little copying is better than a little dependency. - [Go Proverbs from @rob_pike](https://dev.to/chenge/go-proverbs-from-robpike-34gl) #golang #programming
 
-> Done Is Better Than Perfect.
+> Done Is Better Than Perfect. #productivity #perfection
 
-> By failing to prepare; you are preparing to fail.
+> By failing to prepare; you are preparing to fail. #planning #failure
 
-> Have patience; all things are difficult before they become easy.
+> Have patience; all things are difficult before they become easy. #patience #learning
 
-> Rare things become common at scale
+> Rare things become common at scale #scale #engineering
 
-> Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps.
+> Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
 
 Keep it simple. 
 > Steve Jobs has a good quote on this:
-‘Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it’s worth it in the end because once you get there, you can move mountains.’
+'Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it's worth it in the end because once you get there, you can move mountains.' #simplicity #stevejobs
 
-Simplicity is hard and requires being ruthless, but it allows so much scale.”
+Simplicity is hard and requires being ruthless, but it allows so much scale."
 
-Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates:
+Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates: #engineering #estimation
 
 > In computer programming and software engineering, the ninety-ninety rule is a humorous aphorism that states:
     The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.
-    — Tom Cargill, Bell Labs
+    — Tom Cargill, Bell Labs
 
-- Pareto principle:
+- Pareto principle: #productivity #principles
 
 > 80% of a piece of software can be written in 20% of the total allocated time. Conversely, the hardest 20% of the code takes 80% of the time.
 
-- Parkinson’s law 
+- Parkinson's law #productivity #principles
 > Work expands to fill the available time.
 
-- Conway’s law
+- Conway's law #organizations #engineering
 > Organizations produce designs which are copies of the communication structures of these organizations.
 
-- Hyrum’s Law
+- Hyrum's Law #engineering #api
 > With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody.
 
-- Cunningham’s law
+- Cunningham's law #communication #internet
 > The best way to get the right answer on the internet is not to ask a question, but to post the wrong answer.
 
--  Zawinski’s Law 
+-  Zawinski's Law #software #humor
 > Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones that can.
 
-- Price's law
+- Price's law #productivity #teams
 > In any group, 50% of the work is done by the square root number of people.
 > For example:
 > If you have 10 engineers, half the output can be attributed to 3 of them.
 > Out of 100 engineers, 10 will generate an output similar to that of the other 90.
 
-- Ringelmann effect
+- Ringelmann effect #productivity #teams
 > The tendency for individual members of a group to become increasingly less productive as the size of their group increases.
-
-
 
 ## Life
 
-> True happiness comes from the zest of creating new things. - Antoinde De Saint-Exupery
+> True happiness comes from the zest of creating new things. - Antoinde De Saint-Exupery #happiness #creativity
 
-> People do not decide to become extraordinary. They decide to accomplish extraordinary things. - Edmund Hillary
+> People do not decide to become extraordinary. They decide to accomplish extraordinary things. - Edmund Hillary #achievement #motivation
 
-> The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. - Steve Jobs
+> The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. - Steve Jobs #passion #work #stevejobs
 
-> The biggest communication problem is we do not listen to understand. We listen to reply. - Stephen Covey
+> The biggest communication problem is we do not listen to understand. We listen to reply. - Stephen Covey #communication #listening
 
 > The _hedonic treadmill_, also known as hedonic adaptation, is the observed tendency of humans to quickly return to a relatively stable level of happiness despite major positive or negative events or life changes.
-According to this theory, as a person makes more money, expectations and desires rise in tandem, which results in no permanent gain in happiness.
+According to this theory, as a person makes more money, expectations and desires rise in tandem, which results in no permanent gain in happiness. #happiness #psychology
 
-> Striving for success without hard work is like trying to harvest where you haven't planted.
+> Striving for success without hard work is like trying to harvest where you haven't planted. #success #hardwork
 
-> What comes easy won't last, what lasts won't come easy.
+> What comes easy won't last, what lasts won't come easy. #perseverance #effort
 
-> Winners focus on winning, losers focus on winners.
+> Winners focus on winning, losers focus on winners. #focus #success
 
-> Don't get burned twice by the same flame.
+> Don't get burned twice by the same flame. #lessons #mistakes
 
-> The world is full of obvious things which nobody by any chance observes. - Sherlock Holmes
+> The world is full of obvious things which nobody by any chance observes. - Sherlock Holmes #observation #awareness
 
-> Beauty perishes in life, but is immortal in art. - Leonardo da Vinci
-
+> Beauty perishes in life, but is immortal in art. - Leonardo da Vinci #art #beauty
 
 ## Work
 
-> A bad system will beat a good person every time. - W. Edwards Deming
+> A bad system will beat a good person every time. - W. Edwards Deming #systems #management
 
-> https://en.wikipedia.org/wiki/W._Edwards_Deming: book The New Economics for Industry, Government, and Education
+> https://en.wikipedia.org/wiki/W._Edwards_Deming: book The New Economics for Industry, Government, and Education #management #economics
 
-> Every job looks easy when you’re not the one doing it.
+> Every job looks easy when you're not the one doing it. #perspective #work
 
-> In natural hierarchies, we look up for purpose and down for function. [Charity Majors](https://charity.wtf/2024/01/05/questionable-advice-my-boss-says-we-dont-need-any-engineering-managers-is-he-right/).
+> In natural hierarchies, we look up for purpose and down for function. [Charity Majors](https://charity.wtf/2024/01/05/questionable-advice-my-boss-says-we-dont-need-any-engineering-managers-is-he-right/). #leadership #management
 
-> In 2021, Tesla CEO Elon Musk [pressured](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VWHSwt62R53TW25DrLf4kyN9_W1KLHGL504H-2N7jDJv_3q3n_V1-WJV7CgHpCN2c3sbJjR6w6W7k8kJQ10dTBtW2yHZJK5Gh87tW7bkWBF1qHL3hW7fGl-B52nsK7W71ylGF28vjBjW2X4Wkg5MPnDCVqnPJB9fpRRgW6lrF3S1MCQlLN8D23XdmCQkjW4D1gCF8-v_KQW5qBMcd7z72-BW1xZqY84gFB2MVvVPlX82plNWW2y6xW81m68GnW8T0pBd8D3jNxW1Hf92Z697LZMW4X0JMb1xxxQPW67H5rm2PMj4bW5-HVh639Vgk6W7-QDhZ7VCPt2W2dbVCQ8cbDbXN554Gl-V54nCN5FpWfnZhW2zVFJtZX5n-Jq-W1WgK-Q78ykTW2jt1) engineers to stop installing radars, which served as a backup for the vehicles’ eight visible-light cameras, to cut costs. Tesla [reinstated](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VWHSwt62R53TW25DrLf4kyN9_W1KLHGL504H-2N7jDJwh3q3phV1-WJV7CgVZCVPPz6R9k8ZTDN99h-fyCJBBkW4NnvNl6bMnZ1W4Rck3C7x1YY0W5zd4wt3gc85XVnjzJ53psGWSW7ftfJ-13ff4bW7Jyjj314fqkGW1b9cSB6C6q1zW3n3ynL17JRX2W4hhG6z6bxWKnW5vTh_m1B8QX2V6Gf2g64Yg4zW1FTnvm4bHdqjW7zx9801zsxV7W95_xBP1XCzRVW1tG1yR5SWpDjVc77Pl4cB0FZW1m8LP08872xBW1g3ps773TdqvW2vLQcT8gRGjPW7Pm5Y-6hFSDCW1VNbZD2hKK9kW4fZRzf5KKFrFW9ctKKz9bd00rW5FtMVv1q4qxMW5XzM9s94DyhVVlFrRb35LxlB3m4C1) radars in January 2023, and crashes fell in that quarter
+> In 2021, Tesla CEO Elon Musk [pressured](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VWHSwt62R53TW25DrLf4kyN9_W1KLHGL504H-2N7jDJv_3q3n_V1-WJV7CgHpCN2c3sbJjR6w6W7k8kJQ10dTBtW2yHZJK5Gh87tW7bkWBF1qHL3hW7fGl-B52nsK7W71ylGF28vjBjW2X4Wkg5MPnDCVqnPJB9fpRRgW6lrF3S1MCQlLN8D23XdmCQkjW4D1gCF8-v_KQW5qBMcd7z72-BW1xZqY84gFB2MVvVPlX82plNWW2y6xW81m68GnW8T0pBd8D3jNxW1Hf92Z697LZMW4X0JMb1xxxQPW67H5rm2PMj4bW5-HVh639Vgk6W7-QDhZ7VCPt2W2dbVCQ8cbDbXN554Gl-V54nCN5FpWfnZhW2zVFJtZX5n-Jq-W1WgK-Q78ykTW2jt1) engineers to stop installing radars, which served as a backup for the vehicles' eight visible-light cameras, to cut costs. Tesla [reinstated](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VWHSwt62R53TW25DrLf4kyN9_W1KLHGL504H-2N7jDJwh3q3phV1-WJV7CgVZCVPPz6R9k8ZTDN99h-fyCJBBkW4NnvNl6bMnZ1W4Rck3C7x1YY0W5zd4wt3gc85XVnjzJ53psGWSW7ftfJ-13ff4bW7Jyjj314fqkGW1b9cSB6C6q1zW3n3ynL17JRX2W4hhG6z6bxWKnW5vTh_m1B8QX2V6Gf2g64Yg4zW1FTnvm4bHdqjW7zx9801zsxV7W95_xBP1XCzRVW1tG1yR5SWpDjVc77Pl4cB0FZW1m8LP08872xBW1g3ps773TdqvW2vLQcT8gRGjPW7Pm5Y-6hFSDCW1VNbZD2hKK9kW4fZRzf5KKFrFW9ctKKz9bd00rW5FtMVv1q4qxMW5XzM9s94DyhVVlFrRb35LxlB3m4C1) radars in January 2023, and crashes fell in that quarter #tesla #leadership #safety
 
-> [The Peter principle](https://en.m.wikipedia.org/wiki/Peter_principle) is a concept in management developed by [Laurence J. Peter](https://en.m.wikipedia.org/wiki/Laurence_J._Peter) which observes that people in a hierarchy tend to rise to "a level of respective incompetence": employees are promoted based on their success in previous jobs until they reach a level at which they are no longer competent, as skills in one job do not necessarily translate to another.
+> [The Peter principle](https://en.m.wikipedia.org/wiki/Peter_principle) is a concept in management developed by [Laurence J. Peter](https://en.m.wikipedia.org/wiki/Laurence_J._Peter) which observes that people in a hierarchy tend to rise to "a level of respective incompetence": employees are promoted based on their success in previous jobs until they reach a level at which they are no longer competent, as skills in one job do not necessarily translate to another. #management #careers
 
-- Tech Lead
+- Tech Lead #leadership #engineering
 
 > In an ideal world, the tech lead is the guru with the respect of all the devs, the experienced senior or principal engineer that has seen it all and knows it all. These gurus are a rare breed though, and there is a shortage of good seniors in the market. The lead should be experienced, yes, but also important here I think is that the tech lead is a strong communicator and culture setter. The tech lead should know the capabilities, hopes, and dreams of their team well. Together with the people working on the horizontal levels (for example, chapter leads and learning & development managers) the tech lead would be wise to create a culture of continuous learning. Dev culture can be meritocratic, and this can be fine, as long as everyone builds each other up. So "Pfft, this guy didn't even know about X in the CLI" is a red flag, and alternatively "Owww, but you could also just fix this from the CLI, let me show you if you want!" is the green flag you want. I believe this starts at the top! If your tech leads adopt this attitude, while also always being open to learning new things from others, your team will flourish. It starts at the top. Key responsibilities: solution design, quality assurance, culture setting, standard operating procedures, team learning & development, problem-solving. Ideally, the tech lead also has business acumen, but the position can be executed without it if the tech lead has strong support on the wings by the other roles.
 
-![1689117748607](https://github.com/romitagl/kgraph/assets/7878798/7006673b-056e-4b81-ae49-bd87794dbeaf)
+![1689117748607](https://github.com/romitagl/kgraph/assets/7878798/7006673b-056e-4b81-ae49-bd87794dbeaf) #leadership #diagram
 
 ## Motors
 
-> Adding power makes you faster on the straights. Subtracting weight makes you faster everywhere. - Colin Chapman
-> If everything seems under control, you’re just not going fast enough. – Mario Andretti
-> Straight roads are for fast cars, turns are for fast drivers. — Colin McRae
-
-## Resources
-
-- Visualisations of quotes, ideas and wisdom https://www.golimitless.xyz, https://twitter.com/GoLimitless
-
-![Eisenhower matrix](https://github.com/romitagl/kgraph/assets/7878798/ab4d5dea-f5dc-4dc6-ba53-160fdde10397)
-
-
-Translated from Japanese, ikigai means “reason to live.”:
-![Ikigai](https://github.com/user-attachments/assets/6c0548f0-363f-4ee7-8861-5a564661f0ea)
-
+> Adding power makes you faster on the straights. Subtracting weight makes you faster everywhere. - Colin Chapman #racing #engineering
+> If everything seems under control, you're just not going fast enough. – Mario Andretti #racing #risk
+> Straight roads are for fast cars, turns are for fast drivers. — Colin McRae #racing #skill

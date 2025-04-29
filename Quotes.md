@@ -95,8 +95,6 @@ According to this theory, as a person makes more money, expectations and desires
 
 > A bad system will beat a good person every time. - W. Edwards Deming #systems #management
 
-> https://en.wikipedia.org/wiki/W._Edwards_Deming: book The New Economics for Industry, Government, and Education #management #economics
-
 > Every job looks easy when you're not the one doing it. #perspective #work
 
 > In natural hierarchies, we look up for purpose and down for function. [Charity Majors](https://charity.wtf/2024/01/05/questionable-advice-my-boss-says-we-dont-need-any-engineering-managers-is-he-right/). #leadership #management
@@ -114,5 +112,7 @@ According to this theory, as a person makes more money, expectations and desires
 ## Motors
 
 > Adding power makes you faster on the straights. Subtracting weight makes you faster everywhere. - Colin Chapman #racing #engineering
+
 > If everything seems under control, you're just not going fast enough. – Mario Andretti #racing #risk
+
 > Straight roads are for fast cars, turns are for fast drivers. — Colin McRae #racing #skill

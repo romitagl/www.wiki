@@ -1,213 +1,213 @@
 ## Knowledge Graphs
 
-* An introduction to Knowledge Graphs http://ai.stanford.edu/blog/introduction-to-knowledge-graphs/ #knowledge #ai #graphs
+* An introduction to Knowledge Graphs (Stanford AI Blog) http://ai.stanford.edu/blog/introduction-to-knowledge-graphs/ #knowledge #ai #graphs
 
   > A knowledge graph is a directed labeled graph in which we have associated domain specific meanings with nodes and edges. Anything can act as a node, for example, people, company, computer, etc. An edge label captures the relationship of interest between the nodes, for example, a friendship relationship between two people, a customer relationship between a company and person, or a network connection between two computers, etc.
 
 ## Content Creation
 
-* Hashnode https://hashnode.com - Blogging platform with automatic GitHub backup, Markdown editor, custom domain support. #blogging #tools
+* Hashnode - Blogging platform with automatic GitHub backup, Markdown editor, custom domain support. https://hashnode.com #blogging #tools
 
-* MkDocs https://www.mkdocs.org - MkDocs is a static site generator that's geared towards building project documentation. Documentation source files are written in Markdown. #documentation #markdown
+* MkDocs - Static site generator that's geared towards building project documentation. Documentation source files are written in Markdown. https://www.mkdocs.org #documentation #markdown
 
 
 ## SW Design
 
-* Twelve-factor application principles https://12factor.net #principles #architecture
+* Twelve-factor application principles for modern software development. https://12factor.net #principles #architecture
 
-* Data Lake https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/ #data #architecture
+* Data Lake - Hitchhiker's Guide to understanding and implementing data lakes. https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/ #data #architecture
 
-* 10 Advanced Algorithms for System Design Interview #algorithms #interview
+* 10 Advanced Algorithms you should learn before System Design Interviews. #algorithms #interview
 
 ### API 
 
-* API protocols in 2023 https://blog.postman.com/api-protocols-in-2023 #api #protocols
+* API protocols in 2023 - Comprehensive overview from Postman Blog. https://blog.postman.com/api-protocols-in-2023 #api #protocols
 
-* API Best Practices https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design #api #bestpractices
+* API Best Practices from Microsoft Azure Architecture. https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design #api #bestpractices
 
-* HTTP response status codes https://developer.mozilla.org/en-US/docs/Web/HTTP/Status - HTTP response status codes indicate whether a specific request has been successfully completed. Responses are grouped in five classes #http #api
+* HTTP response status codes - Complete reference from Mozilla Developer Network. https://developer.mozilla.org/en-US/docs/Web/HTTP/Status #http #api
 
-* FastAPI https://github.com/tiangolo/fastapi - FastAPI is a modern, fast (high-performance), web framework for building APIs #python #api
+* FastAPI - Modern, high-performance web framework for building APIs with Python. https://github.com/tiangolo/fastapi #python #api
 
-* Directus https://github.com/directus/directus - Directus is an instant REST+GraphQL API and intuitive no-code data collaboration app for any SQL database. #api #graphql #database
+* Directus - Instant REST+GraphQL API and intuitive no-code data collaboration app for any SQL database. https://github.com/directus/directus #api #graphql #database
 
-* Kubernetes API Conventions https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md #kubernetes #api
+* Kubernetes API Conventions - Official guidance for API development. https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md #kubernetes #api
 
 ### Diagrams
 
-* Diagramming with diagrams.net/draw.io #diagrams #tools
-  - https://www.diagrams.net/doc/
-  - https://www.diagrams.net/features
-  - https://www.diagrams.net/example-diagrams
+* Diagramming with diagrams.net/draw.io - Popular open-source diagramming tool with extensive features. #diagrams #tools
+  - Documentation: https://www.diagrams.net/doc/
+  - Features overview: https://www.diagrams.net/features
+  - Example diagrams: https://www.diagrams.net/example-diagrams
 
-* Online whiteboard https://sketch.diagrams.net/ #diagrams #whiteboard
+* Online whiteboard for collaborative diagramming. https://sketch.diagrams.net/ #diagrams #whiteboard
 
-* Design Diagrams https://diagrams.mingrammer.com/ #diagrams #design
+* Design Diagrams - Diagrams as code for cloud system architecture. https://diagrams.mingrammer.com/ #diagrams #design
 
-* UML Diagrams https://plantuml.com/ #uml #diagrams
+* UML Diagrams with PlantUML - Create diagrams from text description. https://plantuml.com/ #uml #diagrams
 
 ### Message Queues
 
-* The Big Little Guide to Message Queues https://sudhir.io/the-big-little-guide-to-message-queues #queue #messaging
+* The Big Little Guide to Message Queues - Comprehensive introduction to message queue systems. https://sudhir.io/the-big-little-guide-to-message-queues #queue #messaging
 
-* Redpanda https://github.com/vectorizedio/redpanda - Real-time streaming Kafka replacement #kafka #streaming
+* Redpanda - High-performance real-time streaming Kafka replacement. https://github.com/vectorizedio/redpanda #kafka #streaming
 
 ### Search
 
-* Sonic https://crates.io/crates/sonic-server - Sonic is a fast, lightweight and schema-less search backend. It ingests search texts and identifier tuples that can then be queried against in a microsecond's time. #search #rust
+* Sonic - Fast, lightweight and schema-less search backend. It ingests search texts and identifier tuples that can be queried against in microseconds. https://crates.io/crates/sonic-server #search #rust
 
 ## DevOps
 
-* KodeKloud Engineer Course https://kodekloud.com/p/kodekloud-engineer #devops #course
+* KodeKloud Engineer Course - Hands-on DevOps training platform. https://kodekloud.com/p/kodekloud-engineer #devops #course
 
-* Free DevOps Course https://www.udemy.com/course/learn-devops/learn/lecture/10642018 #devops #free
+* Free DevOps Course on Udemy - Introduction to DevOps methodologies. https://www.udemy.com/course/learn-devops/learn/lecture/10642018 #devops #free
 
-* Prometheus Course https://github.com/in4it/prometheus-course #monitoring #prometheus
+* Prometheus Course - Learn monitoring with Prometheus. https://github.com/in4it/prometheus-course #monitoring #prometheus
 
-* Docker Best Practices https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices #docker #bestpractices
+* Docker Best Practices from Microsoft - Guidelines for effective Docker images. https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices #docker #bestpractices
 
-* Best practices for writing Dockerfiles https://docs.docker.com/develop/develop-images/dockerfile_best-practices/ #docker #bestpractices
+* Best practices for writing Dockerfiles - Official Docker documentation. https://docs.docker.com/develop/develop-images/dockerfile_best-practices/ #docker #bestpractices
 
-* Dagger https://docs.dagger.io/ - A portable devkit for CI/CD pipelines that helps you build powerful CI/CD pipelines quickly, then run them anywhere. Developed in the open by the creators of Docker. #cicd #docker
+* Dagger - Portable devkit for CI/CD pipelines by Docker creators. https://docs.dagger.io/ #cicd #docker
 
-* CUE Configuration Language https://cuelang.org/docs/about/ - CUE is an open-source data validation language and inference engine. #configuration
+* CUE Configuration Language - Open-source data validation language and inference engine. https://cuelang.org/docs/about/ #configuration
 
 ### Kubernetes
 
-* Kubernetes Courses #kubernetes #learning
-  - https://github.com/kodekloudhub/certified-kubernetes-administrator-course
-  - https://kube.academy/
+* Kubernetes Courses - Learn Kubernetes administration and development: #kubernetes #learning
+  - Certified Kubernetes Administrator: https://github.com/kodekloudhub/certified-kubernetes-administrator-course
+  - KubeAcademy: https://kube.academy/
 
-* K8S-Nomad https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad #kubernetes #nomad
+* K8S-Nomad - Kubernetes user's guide to HashiCorp Nomad. https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad #kubernetes #nomad
 
-* Kubernetes setup https://github.com/wardviaene/on-prem-or-cloud-agnostic-kubernetes #kubernetes #setup
+* Kubernetes setup for on-premises or cloud-agnostic environments. https://github.com/wardviaene/on-prem-or-cloud-agnostic-kubernetes #kubernetes #setup
 
-* CKS CKA CKAD Simulator https://killer.sh/ #kubernetes #certification
+* CKS CKA CKAD Simulator - Practice environment for Kubernetes certification exams. https://killer.sh/ #kubernetes #certification
 
-* Kubernetes Best Practices 101 https://github.com/diegolnasc/kubernetes-best-practices #kubernetes #bestpractices
+* Kubernetes Best Practices 101 - Collection of best practices for Kubernetes deployments. https://github.com/diegolnasc/kubernetes-best-practices #kubernetes #bestpractices
 
 ### Linux
 
-* Bash Handbook https://github.com/denysdovhan/bash-handbook #bash #linux
+* Bash Handbook - Comprehensive guide to Bash scripting. https://github.com/denysdovhan/bash-handbook #bash #linux
 
-* Linux Commands http://www.pixelbeat.org/cmdline.html #linux #commands
+* Linux Commands reference - Essential commands for Linux administration. http://www.pixelbeat.org/cmdline.html #linux #commands
 
-* Cheat https://github.com/cheat/cheat - Create and view interactive cheatsheets on the command line #linux #tools
+* Cheat - Create and view interactive cheatsheets on the command line. https://github.com/cheat/cheat #linux #tools
 
-* Linux Foundation Free Courses https://training.linuxfoundation.org/resources/?_sft_content_type=free-course&utm_source=lftraining #linux #free
+* Linux Foundation Free Courses - Official training resources. https://training.linuxfoundation.org/resources/?_sft_content_type=free-course&utm_source=lftraining #linux #free
 
-* CRIU https://github.com/checkpoint-restore/criu - Checkpoint and Restore in Userspace is a utility to checkpoint/restore Linux tasks #linux #tools
+* CRIU - Checkpoint and Restore in Userspace utility for Linux tasks. https://github.com/checkpoint-restore/criu #linux #tools
 
 ## AI/ML
 
-* Machine Learning for Beginners - A Curriculum https://github.com/microsoft/ML-For-Beginners #ml #learning
+* Machine Learning for Beginners - Microsoft's curriculum for ML education. https://github.com/microsoft/ML-For-Beginners #ml #learning
 
-* TensorFlow fundamentals https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals #tensorflow #learning
+* TensorFlow fundamentals - Official Microsoft learning path. https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals #tensorflow #learning
 
-* PyTorch and Deep Learning for Decision Makers https://training.linuxfoundation.org/training/pytorch-and-deep-learning-for-decision-makers-lfs116x #pytorch #deeplearning
+* PyTorch and Deep Learning for Decision Makers - Linux Foundation course. https://training.linuxfoundation.org/training/pytorch-and-deep-learning-for-decision-makers-lfs116x #pytorch #deeplearning
 
-* Data and AI Fundamentals https://www.edx.org/course/data-and-ai-fundamentals #ai #data #learning
+* Data and AI Fundamentals - edX course covering essential concepts. https://www.edx.org/course/data-and-ai-fundamentals #ai #data #learning
 
-* AI Products Design https://github.com/ttzt/catalog_of_requirements_for_ai_products - Catalog of requirements for AI products #ai #design
+* AI Products Design - Catalog of requirements for AI products. https://github.com/ttzt/catalog_of_requirements_for_ai_products #ai #design
 
-* Practical Deep Learning https://course.fast.ai - A free course designed for people with some coding experience, who want to learn how to apply deep learning and machine learning to practical problems #deeplearning #free
+* Practical Deep Learning - Free course for applied machine learning. https://course.fast.ai #deeplearning #free
 
 ### Generative AI
 
-* Encoder-Decoder Architecture https://www.cloudskillsboost.google/course_templates/543 #generativeai #architecture
+* Encoder-Decoder Architecture - Google Cloud Skills training module. https://www.cloudskillsboost.google/course_templates/543 #generativeai #architecture
 
-* Transformer Models and BERT Model https://www.cloudskillsboost.google/course_templates/538 #transformers #bert
+* Transformer Models and BERT Model - Google Cloud Skills training module. https://www.cloudskillsboost.google/course_templates/538 #transformers #bert
 
-* Create Image Captioning Models https://www.cloudskillsboost.google/course_templates/542 #imagecaptioning #ai
+* Create Image Captioning Models - Google Cloud Skills training module. https://www.cloudskillsboost.google/course_templates/542 #imagecaptioning #ai
 
 ### MLOps
 
-* Machine Learning Operations https://ml-ops.org #mlops
+* Machine Learning Operations - Community-driven MLOps principles and practices. https://ml-ops.org #mlops
 
-* LF AI & Data Foundation Interactive Landscape https://landscape.lfai.foundation #ai #landscape
+* LF AI & Data Foundation Interactive Landscape - Comprehensive overview of AI tools. https://landscape.lfai.foundation #ai #landscape
 
-* Model management with Azure ML https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment #mlops #azure
+* Model management with Azure ML - Microsoft's approach to MLOps. https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment #mlops #azure
 
-* Awesome MLOps https://github.com/visenger/awesome-mlops #mlops #resources
+* Awesome MLOps - Curated list of MLOps resources. https://github.com/visenger/awesome-mlops #mlops #resources
 
-* Operationalizing Machine Learning https://arxiv.org/pdf/2209.09125.pdf - An Interview Study #mlops #research
+* Operationalizing Machine Learning - Interview Study research paper. https://arxiv.org/pdf/2209.09125.pdf #mlops #research
 
-* MLOps Overview, Definition, and Architecture https://arxiv.org/ftp/arxiv/papers/2205/2205.02302.pdf #mlops #architecture
+* MLOps: Overview, Definition, and Architecture - Research paper on MLOps practices. https://arxiv.org/ftp/arxiv/papers/2205/2205.02302.pdf #mlops #architecture
 
 ## Programming
 
 ### Competitions
 
-* Code Golf https://en.wikipedia.org/wiki/Code_golf - A type of recreational computer programming competition in which participants strive to achieve the shortest possible source code that solves a certain problem #programming #competition
+* Code Golf - Recreational programming competition for shortest possible code solutions. https://en.wikipedia.org/wiki/Code_golf #programming #competition
 
-* The International Obfuscated C Code Contest https://www.ioccc.org #c #competition
+* The International Obfuscated C Code Contest - Famous C programming competition. https://www.ioccc.org #c #competition
 
 ### Git & Markdown
 
-* Mastering Markdown https://guides.github.com/features/mastering-markdown/ #markdown #github
+* Mastering Markdown - GitHub's guide to effective markdown usage. https://guides.github.com/features/mastering-markdown/ #markdown #github
 
-* Git from the bottom up https://jwiegley.github.io/git-from-the-bottom-up/ #git #learning
+* Git from the bottom up - In-depth exploration of Git internals. https://jwiegley.github.io/git-from-the-bottom-up/ #git #learning
 
 ### Front-end
 
-* Awesome Vue https://github.com/vuejs/awesome-vue #vue #frontend
+* Awesome Vue - Curated list of Vue.js resources and libraries. https://github.com/vuejs/awesome-vue #vue #frontend
 
-* React vs Vue https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/ #react #vue
+* React vs Vue - Detailed comparison guide of popular frontend frameworks. https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/ #react #vue
 
-* Front-end development toolkit https://www.fetoolkit.io/ #frontend #tools
+* Front-end development toolkit - Collection of tools for web development. https://www.fetoolkit.io/ #frontend #tools
 
-* Astro https://astro.build/ - Astro is an all-in-one web framework for building fast, content-focused websites. #frontend #framework
+* Astro - All-in-one web framework for building fast, content-focused websites. https://astro.build/ #frontend #framework
 
 #### Libraries
 
-* JS Graph Rendering https://elise-deux.medium.com/the-list-of-graph-visualization-libraries-7a7b89aab6a6 #javascript #visualization
+* JS Graph Rendering - List of JavaScript graph visualization libraries. https://elise-deux.medium.com/the-list-of-graph-visualization-libraries-7a7b89aab6a6 #javascript #visualization
 
-* JavaScript charts and data visualization https://blog.bitsrc.io/11-javascript-charts-and-data-visualization-libraries-for-2018-f01a283a5727 #javascript #visualization
+* JavaScript charts and data visualization libraries. https://blog.bitsrc.io/11-javascript-charts-and-data-visualization-libraries-for-2018-f01a283a5727 #javascript #visualization
 
-* Vue Material Design https://github.com/flatlogic/material-vue #vue #material
+* Vue Material Design - Material design components for Vue.js applications. https://github.com/flatlogic/material-vue #vue #material
 
 ### Go
 
-* Practical Go Lessons https://www.practical-go-lessons.com/ #go #learning
+* Practical Go Lessons - Comprehensive guide to Go programming. https://www.practical-go-lessons.com/ #go #learning
 
-* Learning Go by examples https://dev.to/aurelievache/series/13751 #go #learning
+* Learning Go by examples - Practical tutorial series on Dev.to. https://dev.to/aurelievache/series/13751 #go #learning
 
 ### C++
 
-* C++ Cheat Sheets https://hackingcpp.com/cpp/cheat_sheets.html #cpp #cheatsheet
+* C++ Cheat Sheets - Comprehensive reference for C++ programming. https://hackingcpp.com/cpp/cheat_sheets.html #cpp #cheatsheet
 
 ### Python
 
-* Intro to Python https://docs.microsoft.com/en-us/learn/modules/intro-to-python/ #python #learning
+* Intro to Python - Microsoft's learning module for Python beginners. https://docs.microsoft.com/en-us/learn/modules/intro-to-python/ #python #learning
 
 ## Web
 
-* Supertokens https://github.com/supertokens/supertokens-core - Open-Source auth provider #authentication #opensource
+* Supertokens - Open-Source authentication provider for web applications. https://github.com/supertokens/supertokens-core #authentication #opensource
 
 ### Web3
 
-* Odysee https://odysee.com/ - Odysee is a video sharing platform that runs on the LBRY decentralized blockchain, which allows creators to earn tokens without being censored or controlled by a central authority. #web3 #decentralized
+* Odysee - Video sharing platform built on the LBRY decentralized blockchain. https://odysee.com/ #web3 #decentralized
 
 ## Tools
 
-* YouTube-DL https://github.com/ytdl-org/youtube-dl - Download YouTube videos #youtube #download
+* YouTube-DL - Command-line program to download videos from YouTube. https://github.com/ytdl-org/youtube-dl #youtube #download
 
-* Overleaf https://www.overleaf.com/ - LaTeX online editor #latex #online
+* Overleaf - Online LaTeX editor with real-time collaboration. https://www.overleaf.com/ #latex #online
 
-* NocoDB https://github.com/nocodb/nocodb - The Open Source Airtable alternative - Powered by Vue.js #database #vue
+* NocoDB - Open Source Airtable alternative powered by Vue.js. https://github.com/nocodb/nocodb #database #vue
 
-* Czkawka https://github.com/qarmin/czkawka - Free app to remove unnecessary files from your computer #cleanup #utility
+* Czkawka - Free utility to find and remove unnecessary files. https://github.com/qarmin/czkawka #cleanup #utility
 
-* Flyway https://flywaydb.org/ - Database Schema migration tool #database #migration
+* Flyway - Database Schema migration tool with version control. https://flywaydb.org/ #database #migration
 
-* Puter https://github.com/HeyPuter/puter - Advanced, open-source internet operating system that runs in the browser #os #browser
+* Puter - Advanced, open-source internet operating system that runs in the browser. https://github.com/HeyPuter/puter #os #browser
 
-* Axiom https://axiom.ai/ - No Code Automator - Browser based #nocode #automation
+* Axiom - Browser-based No Code Automation platform. https://axiom.ai/ #nocode #automation
 
-* ExplainPaper https://www.explainpaper.com/ - A better way to read academic papers #research #learning
+* ExplainPaper - AI-powered tool to better understand academic papers. https://www.explainpaper.com/ #research #learning
 
-* Meta Imagine https://imagine.meta.com - Online AI image generator #image #ai
+* Meta Imagine - Meta's AI-powered online image generator. https://imagine.meta.com #image #ai
 
-* Codeium https://codeium.com - Coding assistant (Copilot alternative) #coding #ai
+* Codeium - Free Copilot alternative for code assistance. https://codeium.com #coding #ai
 
-* Perplexity AI https://www.perplexity.ai - AI-powered search engine that provides direct, up-to-date answers to user queries. It searches the web in real-time. #ai #search
+* Perplexity AI - AI-powered search engine with real-time answers. https://www.perplexity.ai #ai #search

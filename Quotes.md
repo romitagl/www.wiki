@@ -24,47 +24,40 @@
 
 > Rare things become common at scale #scale #engineering
 
-> Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
-
-Keep it simple. 
+> Keep it simple. 
 > Steve Jobs has a good quote on this:
-'Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it's worth it in the end because once you get there, you can move mountains.' #simplicity #stevejobs
+> 'Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it's worth it in the end > because once you get there, you can move mountains.' #simplicity #stevejobs
 
-Simplicity is hard and requires being ruthless, but it allows so much scale."
+> Simplicity is hard and requires being ruthless, but it allows so much scale."
 
-Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates: #engineering #estimation
+> Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates: #engineering #estimation
 
 > In computer programming and software engineering, the ninety-ninety rule is a humorous aphorism that states:
-    The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.
-    — Tom Cargill, Bell Labs
+> The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code > accounts for the other 90 percent of the development time. — Tom Cargill, Bell Labs
 
-- Pareto principle: #productivity #principles
+> 80% of a piece of software can be written in 20% of the total allocated time. Conversely, the hardest 20% of the code takes 80% of the time. - Pareto principle: #productivity #principles
 
-> 80% of a piece of software can be written in 20% of the total allocated time. Conversely, the hardest 20% of the code takes 80% of the time.
+> Changing random stuff until your program works is "hacky" and "bad coding practice". But if you do it fast enough it is "Machine Learning" and pays 4x your current salary - CS 4620 Intelligent Systems
 
-- Parkinson's law #productivity #principles
-> Work expands to fill the available time.
+> Work expands to fill the available time. - Parkinson's law #productivity #principles
 
-- Conway's law #organizations #engineering
-> Organizations produce designs which are copies of the communication structures of these organizations.
+> Organizations produce designs which are copies of the communication structures of these organizations. - Conway's law #organizations #engineering
 
-- Hyrum's Law #engineering #api
-> With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody.
+> With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody. - Hyrum's Law #engineering #api
 
-- Cunningham's law #communication #internet
-> The best way to get the right answer on the internet is not to ask a question, but to post the wrong answer.
+> The best way to get the right answer on the internet is not to ask a question, but to post the wrong answer. - Cunningham's law #communication #internet
 
--  Zawinski's Law #software #humor
-> Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones that can.
+> Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones that can. -  Zawinski's Law #software #humor
 
-- Price's law #productivity #teams
 > In any group, 50% of the work is done by the square root number of people.
 > For example:
 > If you have 10 engineers, half the output can be attributed to 3 of them.
-> Out of 100 engineers, 10 will generate an output similar to that of the other 90.
+> Out of 100 engineers, 10 will generate an output similar to that of the other 90. - Price's law #productivity #teams
 
-- Ringelmann effect #productivity #teams
-> The tendency for individual members of a group to become increasingly less productive as the size of their group increases.
+> The tendency for individual members of a group to become increasingly less productive as the size of their group increases. - Ringelmann effect #productivity #teams
+
+> Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding > complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status > should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
+
 
 ## Life
 
@@ -76,8 +69,8 @@ Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when
 
 > The biggest communication problem is we do not listen to understand. We listen to reply. - Stephen Covey #communication #listening
 
-> The _hedonic treadmill_, also known as hedonic adaptation, is the observed tendency of humans to quickly return to a relatively stable level of happiness despite major positive or negative events or life changes.
-According to this theory, as a person makes more money, expectations and desires rise in tandem, which results in no permanent gain in happiness. #happiness #psychology
+> The _hedonic treadmill_, also known as hedonic adaptation, is the observed tendency of humans to quickly return to a relatively stable > level of happiness despite major positive or negative events or life changes.
+> According to this theory, as a person makes more money, expectations and desires rise in tandem, which results in no permanent gain in > happiness. #happiness #psychology
 
 > Striving for success without hard work is like trying to harvest where you haven't planted. #success #hardwork
 

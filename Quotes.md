@@ -61,6 +61,10 @@
 
 ## Life
 
+> The secret to success is consistency, not intensity - consistency beats intensity every time. #success #consistency
+
+> Success is never owned, it's rented. #success
+
 > True happiness comes from the zest of creating new things. - Antoinde De Saint-Exupery #happiness #creativity
 
 > People do not decide to become extraordinary. They decide to accomplish extraordinary things. - Edmund Hillary #achievement #motivation
@@ -83,6 +87,18 @@
 > The world is full of obvious things which nobody by any chance observes. - Sherlock Holmes #observation #awareness
 
 > Beauty perishes in life, but is immortal in art. - Leonardo da Vinci #art #beauty
+
+> Regret will hurt more than failure ever will. #regret #failure
+
+> If you chase two rabbits, you'll catch none. #focus #success
+
+> Confidence isn't thinking you're better than others, it's knowing you don't have to compare. #confidence
+
+> If you hate Mondays, you're doing life wrong. #mondays
+
+> Your life is the byproduct of your most dominant thoughts, feeling and actions. #life
+
+> Weak people chase pleasure, strong people chase purpose. #purpose
 
 ## Work
 

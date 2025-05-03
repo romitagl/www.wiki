@@ -10,7 +10,6 @@
 
 * MkDocs - Static site generator that's geared towards building project documentation. Documentation source files are written in Markdown. https://www.mkdocs.org #documentation #markdown
 
-
 ## SW Design
 
 * Twelve-factor application principles for modern software development. https://12factor.net #principles #architecture
@@ -183,6 +182,10 @@
 ## Web
 
 * Supertokens - Open-Source authentication provider for web applications. https://github.com/supertokens/supertokens-core #authentication #opensource
+
+### Ads
+
+* Carbon Ads helps advertisers reach developers and creators on tech sites with high-impact and interactive ad units. - https://www.carbonads.net #advertising #monetizing
 
 ### Web3
 

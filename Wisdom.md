@@ -24,9 +24,9 @@
 
 > Rare things become common at scale #scale #engineering
 
-> Keep it simple. 
-> Steve Jobs has a good quote on this:
-> 'Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it's worth it in the end > because once you get there, you can move mountains.' #simplicity #stevejobs
+> You can’t manage what you can’t measure - Peter Drucker. If You Can't Define Good, You Can't Measure Good. #metrics #good
+
+> Keep it simple. - Steve Jobs has a good quote on this: 'Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it's worth it in the end > because once you get there, you can move mountains.' #simplicity #stevejobs
 
 > Simplicity is hard and requires being ruthless, but it allows so much scale."
 

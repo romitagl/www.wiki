@@ -100,6 +100,8 @@
 
 > Weak people chase pleasure, strong people chase purpose. #purpose
 
+> It's easier to avoid the dragon than to slay it. #wisdom
+
 ## Work
 
 > A bad system will beat a good person every time. - W. Edwards Deming #systems #management

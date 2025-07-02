@@ -56,7 +56,7 @@
 
 > The tendency for individual members of a group to become increasingly less productive as the size of their group increases. - Ringelmann effect #productivity #teams
 
-> Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding > complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status > should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
+> Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
 
 
 ## Life

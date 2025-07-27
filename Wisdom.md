@@ -24,7 +24,7 @@
 
 > Rare things become common at scale #scale #engineering
 
-> You can’t manage what you can’t measure - Peter Drucker. If You Can't Define Good, You Can't Measure Good. #metrics #good
+> You can't manage what you can't measure - Peter Drucker. If You Can't Define Good, You Can't Measure Good. #metrics #good
 
 > Keep it simple. - Steve Jobs has a good quote on this: 'Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it's worth it in the end > because once you get there, you can move mountains.' #simplicity #stevejobs
 
@@ -57,7 +57,6 @@
 > The tendency for individual members of a group to become increasingly less productive as the size of their group increases. - Ringelmann effect #productivity #teams
 
 > Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
-
 
 ## Life
 
@@ -102,6 +101,54 @@
 
 > It's easier to avoid the dragon than to slay it. #wisdom
 
+## Leadership
+
+> If you're not driving, don't complain about the destination. #leadership #ownership
+
+> Own the outcome, or someone else will. #leadership #accountability
+
+> Lead the charge or follow the fallout. #leadership #initiative
+
+> Steer it or be steered. #leadership #control
+
+> You shape the strategy or inherit someone else's mess. #leadership #strategy
+
+> Silence is approval. If you don't speak up, you've said yes. #leadership #communication
+
+> A passive manager creates active problems. #leadership #management
+
+> Clarity in direction, consistency in action. #leadership #clarity
+
+> What gets measured gets managed. #leadership #metrics
+
+> Input matters but output wins. #leadership #results
+
+> Hope isn't a strategy. #leadership #planning
+
+> If expectations aren't explicit, failure is inevitable. #leadership #expectations
+
+> The team follows where energy flows. #leadership #energy
+
+> If you wait for perfect, you'll miss progress. #leadership #action
+
+> Decisions make momentum. Indecision kills it. #leadership #decisions
+
+> It's not about having all the answers it's about being the one who finds them. #leadership #problemsolving
+
+> Be in the details, not drowned by them. #leadership #focus
+
+> Leaders remove blockers, not watch them grow. #leadership #execution
+
+> Your team mirrors your mindset. #leadership #culture
+
+> Lead by example or get led by excuses. #leadership #example
+
+> If people are unclear, you didn't lead just spoke. #leadership #communication
+
+> Empower with trust, but expect accountability. #leadership #empowerment
+
+> Praise in public, coach in private, act always. #leadership #feedback
+
 ## Work
 
 > A bad system will beat a good person every time. - W. Edwards Deming #systems #management
@@ -118,15 +165,15 @@
 
 > **Tech Lead** - In an ideal world, the tech lead is the guru with the respect of all the devs, the experienced senior or principal engineer that has seen it all and knows it all. These gurus are a rare breed though, and there is a shortage of good seniors in the market. The lead should be experienced, yes, but also important here I think is that the tech lead is a strong communicator and culture setter. The tech lead should know the capabilities, hopes, and dreams of their team well. Together with the people working on the horizontal levels (for example, chapter leads and learning & development managers) the tech lead would be wise to create a culture of continuous learning. Dev culture can be meritocratic, and this can be fine, as long as everyone builds each other up. So "Pfft, this guy didn't even know about X in the CLI" is a red flag, and alternatively "Owww, but you could also just fix this from the CLI, let me show you if you want!" is the green flag you want. I believe this starts at the top! If your tech leads adopt this attitude, while also always being open to learning new things from others, your team will flourish. It starts at the top. Key responsibilities: solution design, quality assurance, culture setting, standard operating procedures, team learning & development, problem-solving. Ideally, the tech lead also has business acumen, but the position can be executed without it if the tech lead has strong support on the wings by the other roles. #leadership #engineering
 
-> Sell the Outcome, Not the Architecture - Stop leading with your tech stack. Team love the idea of using the newest tools and [building their own orchestration tool](https://substack.com/redirect/5ae581b8-0e56-402a-a9bc-fb7a86dea379?j=eyJ1IjoiMXBkN2lzIn0.44QablHwpqU5-wnMDSYteil-37bz-ji10cOWheIHX88). But it’s not what is on the businesses mind. #techlead
+> Sell the Outcome, Not the Architecture - Stop leading with your tech stack. Team love the idea of using the newest tools and [building their own orchestration tool](https://substack.com/redirect/5ae581b8-0e56-402a-a9bc-fb7a86dea379?j=eyJ1IjoiMXBkN2lzIn0.44QablHwpqU5-wnMDSYteil-37bz-ji10cOWheIHX88). But it's not what is on the businesses mind. #techlead
 
-> If you’re not shaping direction, you’re reacting to it. - If you don’t [understand the business](https://substack.com/redirect/4d0ed8e1-9988-4843-90d0-ab4f231fc322?j=eyJ1IjoiMXBkN2lzIn0.44QablHwpqU5-wnMDSYteil-37bz-ji10cOWheIHX88), you can’t play a strategic role. When there’s a big shift in the market or a new tech on the horizon, business needs someone who can interpret what that data means in context and recommend a direction. #business #lead
+> If you're not shaping direction, you're reacting to it. - If you don't [understand the business](https://substack.com/redirect/4d0ed8e1-9988-4843-90d0-ab4f231fc322?j=eyJ1IjoiMXBkN2lzIn0.44QablHwpqU5-wnMDSYteil-37bz-ji10cOWheIHX88), you can't play a strategic role. When there's a big shift in the market or a new tech on the horizon, business needs someone who can interpret what that data means in context and recommend a direction. #business #lead
 
-> Build Champions, Not Just Stakeholders - A stakeholder is someone you work with. A champion is someone who fights for your work when you're not in the room. If you want to shift how your team is perceived, you need champions, internal allies who believe in your value and actively advocate for your work. How do you build champions? Start by deeply understanding their goals: What metrics do they care about? What are they on the hook to deliver this quarter? What’s broken in their workflow that they’ve just come to accept? #champion
+> Build Champions, Not Just Stakeholders - A stakeholder is someone you work with. A champion is someone who fights for your work when you're not in the room. If you want to shift how your team is perceived, you need champions, internal allies who believe in your value and actively advocate for your work. How do you build champions? Start by deeply understanding their goals: What metrics do they care about? What are they on the hook to deliver this quarter? What's broken in their workflow that they've just come to accept? #champion
 
-> Market your impact. Visibility drives perception. Perception drives influence.  - Too many teams do great work in silence, heads down, shipping features, while the rest of the org forgets they exist. Then, they’re surprised when leadership questions their value. Create a monthly internal update - Call it "What Data Delivered" or "Insights That Moved the Needle." Have fun with it and keep it short, clear, and focused on outcomes. Do quick demos at cross-functional or all-hands meetings - People quickly forget what exist and what models were deployed. A 5-minute demo, even of something old, can spark interest and re-engagement. Highlight team wins and user stories - “The support team used to spend four hours a day pulling reports manually. Now it takes 10 minutes.” These stories stick. Track and share impact metrics: Hours saved,Revenue influenced, Costs avoided, Decisions accelerated #marketing #visibility
+> Market your impact. Visibility drives perception. Perception drives influence.  - Too many teams do great work in silence, heads down, shipping features, while the rest of the org forgets they exist. Then, they're surprised when leadership questions their value. Create a monthly internal update - Call it "What Data Delivered" or "Insights That Moved the Needle." Have fun with it and keep it short, clear, and focused on outcomes. Do quick demos at cross-functional or all-hands meetings - People quickly forget what exist and what models were deployed. A 5-minute demo, even of something old, can spark interest and re-engagement. Highlight team wins and user stories - "The support team used to spend four hours a day pulling reports manually. Now it takes 10 minutes." These stories stick. Track and share impact metrics: Hours saved,Revenue influenced, Costs avoided, Decisions accelerated #marketing #visibility
 
-> Business impact - Plenty of teams grow fast, only to become the architect of their own collapse. The bigger they got, the harder it became to justify their existence. Value didn’t scale with size, and eventually, leadership pulled back. So keep asking yourself (and your team): Are we aligned with top company priorities? Are we solving today’s problems or just optimizing old ones? Are we surfacing new insights that actually change how people operate? And above all, remember: your tools, dashboards, and pipelines are just a means to an end. #business #impact
+> Business impact - Plenty of teams grow fast, only to become the architect of their own collapse. The bigger they got, the harder it became to justify their existence. Value didn't scale with size, and eventually, leadership pulled back. So keep asking yourself (and your team): Are we aligned with top company priorities? Are we solving today's problems or just optimizing old ones? Are we surfacing new insights that actually change how people operate? And above all, remember: your tools, dashboards, and pipelines are just a means to an end. #business #impact
 
 ![1689117748607](https://github.com/romitagl/kgraph/assets/7878798/7006673b-056e-4b81-ae49-bd87794dbeaf) #leadership #diagram
 

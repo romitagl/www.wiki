@@ -105,6 +105,12 @@
 
 > If you're not driving, don't complain about the destination. #leadership #ownership
 
+> Leadership without action is just wishful thinking. #leadership #initiative
+
+> Leadership is the practice of making outcomes inevitable, not incidental. #leadership #execution
+
+> A leader’s job isn’t to watch the game, it’s to change it. #leadership #impact
+
 > Own the outcome, or someone else will. #leadership #accountability
 
 > Lead the charge or follow the fallout. #leadership #initiative

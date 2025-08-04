@@ -52,10 +52,6 @@
 - https://www.fbmondial.com/en/smx-motard/
 - https://www.fantic.com/ii-en/moto/motard/37
 
-## Clothing
-
-- RACING SUITS: https://viruspower.it/tute-racing/
-
 ## Courses
 
 ### Italy
@@ -78,7 +74,7 @@
 - https://automobiliamos.it/pages/futurista#futurista20
 - https://totemautomobili.com
 
-## - Maintenance Understanding SAE Engine Oil Classifications
+## Maintenance Understanding SAE Engine Oil Classifications
 
 The Society of Automotive Engineers (SAE) has established a standardized classification system for engine oils that describes their viscosity characteristics under different temperature conditions.
 

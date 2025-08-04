@@ -1,30 +1,38 @@
 # Events
 
-Stay up to date with upcoming trade shows, rallies, and motorsport events.
+📅 **Upcoming Events**: Stay up to date with trade shows, rallies, and motorsport events.
 
-📅 **Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/embed?src=703d9dde1e6c521271860512a087bd95639c38a8d7193f8c10743e3a11e87a8e%40group.calendar.google.com&ctz=Europe%2FRome)
-
----
-
-# Auctions
-
-- https://www.iconicauctioneers.com
-- https://collectingcars.com
-
-## Japan
-
-- AUTOCOM JAPAN / JAPANESE USED CAR EXPORTER: https://autocj.co.jp
-
-# Restomod
-
-- https://automobiliamos.it/pages/futurista#futurista20
-- https://totemautomobili.com
-
-# Rally
-
-- http://www.kgmotorsport.com
+**Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/embed?src=703d9dde1e6c521271860512a087bd95639c38a8d7193f8c10743e3a11e87a8e%40group.calendar.google.com&ctz=Europe%2FRome)
 
 # Bikes
+
+## Tracks
+
+### Italy
+
+- Cross - Dorno (Pavia): https://www.motocrossdorno.com
+- Ottobiano (Pavia): https://www.southmilanokarting.com
+- Car/Bike - Castelletto di Branduzzo (Pavia): https://motodromo.it/
+- Car/Bike - Cervesina (Pavia): https://www.circuitotazionuvolari.it
+- Pit Bike/Kart - Bergamo: https://www.kartodromo.it
+- Busca (Cuneo): https://kartplanet.it/
+- Cross/Flat Track - Boves (Cuneo): https://www.facebook.com/BisaltaMotorpark/, https://mcdrivers.wordpress.com
+- Gerbolina (Mantova): http://www.racingpark.it
+- Pit Bike - Forli': http://www.gallianopark.com
+- Pit Bike/Kart - Ferrara: https://xbikes20circuit.com
+
+### Ireland
+
+- https://www.adventurepark.ie/calendar/
+- Cross - https://www.watergrasshillmotoxpark.com/
+- Cross - https://doonmotoparc.ie/the-track, https://dirtbikeireland.com/tracks/mx-tracks/doon-mx-parc/
+- Cross - Clonroche, Co. Wexford - https://www.facebook.com/Wexford-Off-Road-Motorcycle-Quad-Club-296957700362132/
+- Car/Bike - Naas, Co. Kildare - https://mondellopark.ie
+- Pit Bike/Kart - https://www.kiltorcan.com/pitbike-test-day
+- Pit Bike/Kart - https://athboykartingcentre.ie/
+- https://whiteriver.ie/
+- https://www.nuttscornercircuit.com/about.html
+- Bike - https://www.kirkistowntrackdays.co.uk/
 
 ## Buy/Sell
 
@@ -62,33 +70,23 @@ Stay up to date with upcoming trade shows, rallies, and motorsport events.
 - https://adrenalinainpista.it/products/gira-in-minimoto-gp-12-pollici-110cc?variant=50903501046091
 - https://motart.it/flat-track/
 
-## Tracks
+# Auctions
 
-### Italy
+- https://www.iconicauctioneers.com
+- https://collectingcars.com
 
-- Cross - Dorno (Pavia): https://www.motocrossdorno.com
-- Ottobiano (Pavia): https://www.southmilanokarting.com
-- Car/Bike - Castelletto di Branduzzo (Pavia): https://motodromo.it/
-- Car/Bike - Cervesina (Pavia): https://www.circuitotazionuvolari.it
-- Pit Bike/Kart - Bergamo: https://www.kartodromo.it
-- Busca (Cuneo): https://kartplanet.it/
-- Cross/Flat Track - Boves (Cuneo): https://www.facebook.com/BisaltaMotorpark/, https://mcdrivers.wordpress.com
-- Gerbolina (Mantova): http://www.racingpark.it
-- Pit Bike - Forli': http://www.gallianopark.com
-- Pit Bike/Kart - Ferrara: https://xbikes20circuit.com
+## Japan
 
-### Ireland
+- AUTOCOM JAPAN / JAPANESE USED CAR EXPORTER: https://autocj.co.jp
 
-- https://www.adventurepark.ie/calendar/
-- Cross - https://www.watergrasshillmotoxpark.com/
-- Cross - https://doonmotoparc.ie/the-track, https://dirtbikeireland.com/tracks/mx-tracks/doon-mx-parc/
-- Cross - Clonroche, Co. Wexford - https://www.facebook.com/Wexford-Off-Road-Motorcycle-Quad-Club-296957700362132/
-- Car/Bike - Naas, Co. Kildare - https://mondellopark.ie
-- Pit Bike/Kart - https://www.kiltorcan.com/pitbike-test-day
-- Pit Bike/Kart - https://athboykartingcentre.ie/
-- https://whiteriver.ie/
-- https://www.nuttscornercircuit.com/about.html
-- Bike - https://www.kirkistowntrackdays.co.uk/
+# Restomod
+
+- https://automobiliamos.it/pages/futurista#futurista20
+- https://totemautomobili.com
+
+# Rally
+
+- http://www.kgmotorsport.com
 
 # Maintenance
 

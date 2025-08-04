@@ -1,10 +1,8 @@
-# Events
+## Events
 
 📅 **Upcoming Events**: Stay up to date with trade shows, rallies, and motorsport events.
 
 **Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/embed?src=703d9dde1e6c521271860512a087bd95639c38a8d7193f8c10743e3a11e87a8e%40group.calendar.google.com&ctz=Europe%2FRome)
-
-# Bikes
 
 ## Tracks
 
@@ -70,27 +68,17 @@
 - https://adrenalinainpista.it/products/gira-in-minimoto-gp-12-pollici-110cc?variant=50903501046091
 - https://motart.it/flat-track/
 
-# Auctions
+## Auctions
 
 - https://www.iconicauctioneers.com
 - https://collectingcars.com
 
-## Japan
-
-- AUTOCOM JAPAN / JAPANESE USED CAR EXPORTER: https://autocj.co.jp
-
-# Restomod
+## Restomod
 
 - https://automobiliamos.it/pages/futurista#futurista20
 - https://totemautomobili.com
 
-# Rally
-
-- http://www.kgmotorsport.com
-
-# Maintenance
-
-## Understanding SAE Engine Oil Classifications
+## - Maintenance Understanding SAE Engine Oil Classifications
 
 The Society of Automotive Engineers (SAE) has established a standardized classification system for engine oils that describes their viscosity characteristics under different temperature conditions.
 

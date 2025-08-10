@@ -101,6 +101,8 @@
 
 > It's easier to avoid the dragon than to slay it. #wisdom
 
+<img width="420" height="400" alt="image" src="https://github.com/user-attachments/assets/c2f78c3e-4b1f-43da-9f14-ea1ab49540cd" />
+
 ## Leadership
 
 > If you're not driving, don't complain about the destination. #leadership #ownership

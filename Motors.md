@@ -76,6 +76,10 @@
 - https://automobiliamos.it/pages/futurista#futurista20
 - https://totemautomobili.com
 
+## Weird stuff
+
+- 3D print motorbike: https://www.pantheondesign.com
+
 ## Maintenance Understanding SAE Engine Oil Classifications
 
 The Society of Automotive Engineers (SAE) has established a standardized classification system for engine oils that describes their viscosity characteristics under different temperature conditions.

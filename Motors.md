@@ -77,6 +77,10 @@
 - https://automobiliamos.it/pages/futurista#futurista20
 - https://totemautomobili.com
 
+## Retrofitting
+
+- https://newtrongroup.it
+
 ## Weird stuff
 
 - 3D print motorbike: https://www.pantheondesign.com

@@ -62,6 +62,8 @@
 
 > The secret to success is consistency, not intensity - consistency beats intensity every time. #success #consistency
 
+> If you keep rolling the dices, eventually you'll get a 6
+
 > Success is never owned, it's rented. #success
 
 > True happiness comes from the zest of creating new things. - Antoinde De Saint-Exupery #happiness #creativity

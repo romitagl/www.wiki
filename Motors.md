@@ -37,7 +37,6 @@
 
 ### Italy
 
-- https://www.houseofbikers.it
 - https://www.camerclub.it/mostra-scambio/
 - https://en.parcoesposizioninovegro.it
 - https://www.automotoretro.it

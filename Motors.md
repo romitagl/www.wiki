@@ -4,6 +4,13 @@
 
 **Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/embed?src=703d9dde1e6c521271860512a087bd95639c38a8d7193f8c10743e3a11e87a8e%40group.calendar.google.com&ctz=Europe%2FRome)
 
+## Cars
+
+### FIAT 500
+
+- Club: https://www.500clubitalia.it
+- Spares & Accessories: https://www.stile500.it
+
 ## Tracks
 
 ### Italy
@@ -85,7 +92,11 @@
 
 - https://newtrongroup.it
 
-## Weird stuff
+## ART
+
+- https://www.massimomeda.it/artist/leonardo-meda/
+
+## All stuff
 
 - 3D print motorbike: https://www.pantheondesign.com
 
@@ -108,18 +119,22 @@ A multigrade oil, such as 10W-40, meets both cold-temperature requirements (the 
 ### Practical Advice for Choosing the Right Oil
 
 #### Cold Climate Considerations
+
 - **For very cold regions (-20°C and below)**: Choose oils with the lowest first number possible, such as 0W-20, 0W-30, or 5W-30. These provide superior cold-start protection when temperatures drop significantly.
 - **For moderately cold climates (-10°C to -20°C)**: 5W-30 or 10W-30 typically offer good cold-start protection while maintaining adequate operating viscosity.
 
 #### Hot Climate Considerations
+
 - **For very hot regions (consistently above 35°C)**: Consider oils with higher second numbers like 10W-40 or 5W-40, which resist thinning at high temperatures.
 - **For stop-and-go driving in hot weather**: A slightly higher second number (like 30 or 40) helps maintain oil pressure during extended idle periods when engines can overheat.
 
 #### Year-Round Recommendations
+
 - **For temperate climates with moderate seasonal changes**: 5W-30 and 10W-30 are excellent all-season choices for most passenger vehicles.
 - **For older engines with higher mileage**: Often benefit from slightly thicker oils (like 10W-40) that can better seal aging components and maintain oil pressure.
 
 #### Always Follow Manufacturer Specifications
+
 - **The vehicle manual takes precedence**: Always prioritize the manufacturer's recommended oil grade over general guidelines, as engines are designed for specific viscosity ranges.
 - **Modern engines often require specific synthetic oils**: Many newer vehicles require special low-viscosity synthetic oils (like 0W-20) for fuel efficiency, regardless of climate.
 

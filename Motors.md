@@ -12,27 +12,7 @@
 - Spares & Accessories: https://www.stile500.it
 - Scrap parts: https://autodemolizionizerbonia.it
 
-## Buy/Sell
-
-### Italy
-
-- https://www.camerclub.it/mostra-scambio/
-- https://en.parcoesposizioninovegro.it
-- https://www.automotoretro.it
-- https://www.duetempibeitempi.it/event/moto-expo-piacenza-2025/
-- https://www.ruotedasogno.com/
-- https://www.motofoceracing.it
-- https://www.motoargento.com
-- https://www.legrandimarche.it
-
 ## Motorbikes
-
-### Supermoto
-
-- https://tmukonline.com/4t-smr-450fi-es/
-- https://www.sherco.com/en/moto/500-sm-factory-2
-- https://www.fbmondial.com/en/smx-motard/
-- https://www.fantic.com/ii-en/moto/motard/37
 
 ### Accessories
 
@@ -51,21 +31,41 @@
 - https://adrenalinainpista.it/products/gira-in-minimoto-gp-12-pollici-110cc?variant=50903501046091
 - https://motart.it/flat-track/
 
-## Auctions
+## Buy/Sell
+
+### Auctions
 
 - https://www.iconicauctioneers.com
 - https://collectingcars.com
 - https://rmsothebys.com
 - https://www.bds.co.jp
 
-## Restomod
+### Restomod
 
 - https://automobiliamos.it/pages/futurista#futurista20
 - https://totemautomobili.com
 
-## Retrofitting
+### Retrofitting
 
 - https://newtrongroup.it
+
+### Italy
+
+- https://www.camerclub.it/mostra-scambio/
+- https://en.parcoesposizioninovegro.it
+- https://www.automotoretro.it
+- https://www.duetempibeitempi.it/event/moto-expo-piacenza-2025/
+- https://www.ruotedasogno.com/
+- https://www.motofoceracing.it
+- https://www.motoargento.com
+- https://www.legrandimarche.it
+
+### Supermoto
+
+- https://tmukonline.com/4t-smr-450fi-es/
+- https://www.sherco.com/en/moto/500-sm-factory-2
+- https://www.fbmondial.com/en/smx-motard/
+- https://www.fantic.com/ii-en/moto/motard/37
 
 ## ART
 

@@ -72,6 +72,8 @@
 
 > The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. - Steve Jobs #passion #work #stevejobs
 
+> Successful people aren't doing what they love because they're rich. They're rich because they've learned to do what they love, and only what they love. #love #success
+
 > The biggest communication problem is we do not listen to understand. We listen to reply. - Stephen Covey #communication #listening
 
 > The _hedonic treadmill_, also known as hedonic adaptation, is the observed tendency of humans to quickly return to a relatively stable > level of happiness despite major positive or negative events or life changes.

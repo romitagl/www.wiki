@@ -47,7 +47,8 @@
 
 ### Retrofitting
 
-- https://newtrongroup.it
+- Car: https://newtrongroup.it
+- Vespa: https://retrokit.it
 
 ### Italy
 

@@ -66,6 +66,8 @@
 
 > Success is never owned, it's rented. #success
 
+> If you think education is expensive, try ignorance. - Derek Bok #ignorance #education
+
 > True happiness comes from the zest of creating new things. - Antoinde De Saint-Exupery #happiness #creativity
 
 > People do not decide to become extraordinary. They decide to accomplish extraordinary things. - Edmund Hillary #achievement #motivation

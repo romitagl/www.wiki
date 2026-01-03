@@ -16,7 +16,7 @@
 
 * Data Lake - Hitchhiker's Guide to understanding and implementing data lakes. https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/ #data #architecture
 
-* 10 Advanced Algorithms you should learn before System Design Interviews. #algorithms #interview
+* Platform Engineering: https://tag-app-delivery.cncf.io/whitepapers/platforms/ - CNCF Certification: https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/
 
 ### API 
 

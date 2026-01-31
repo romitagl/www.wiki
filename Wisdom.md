@@ -64,6 +64,8 @@
 
 > If you keep rolling the dices, eventually you'll get a 6
 
+> "Smart is someone who sits at that intersection of being technically astute but human empathy and having the ability to infer the unspoken, the around the corners, the unknowables." These individuals possess something that transcends pure analytical ability. Their value comes from a unique combination of data analysis, first principles thinking, life experience, wisdom, and the ability to sense other people and situations. People who are able to preempt problems before they show up just because you feel the vibe. And the vibe came from a combination of data, analysis, first principle, life experience, wisdom, sensing other people. That vibe, I think that’s smart - Jensen Huang #smart
+
 > Success is never owned, it's rented. #success
 
 > If you think education is expensive, try ignorance. - Derek Bok #ignorance #education

@@ -149,3 +149,200 @@ A multigrade oil, such as 10W-40, meets both cold-temperature requirements (the 
 
 
 ![SAE-Viscosity-1-1030x894](https://github.com/user-attachments/assets/7f8ddd7c-c9fb-4d5b-86d8-d741ef41f2ba)
+
+# FIAT 500 CLASSIC (1971) – PRACTICAL OWNER MANUAL
+
+## Overview
+This guide is designed for owners of the classic Fiat 500 (650cc engine), covering:
+- basic maintenance
+- carburetor tuning
+- ignition setup
+- common problems and fixes
+- practical “mechanic tricks”
+
+---
+
+## Engine Basics
+- Engine: 2-cylinder air-cooled
+- Carburetor: Weber 26 IMB / Weber 28 IMB
+- Ignition: points-based distributor
+- Fuel system: mechanical pump
+
+---
+
+## Ideal Basic Settings
+
+### Carburetor (Weber 28 IMB)
+- Main jet: 115
+- Idle jet: 45
+- Air corrector: 190
+- Emulsion tube: F30
+
+### Idle mixture screw
+- Start at: 1.5 turns open
+
+### Ignition timing
+- ~10° before top dead center
+
+---
+
+## Carburetor Adjustment Procedure
+
+1. Warm up engine (3–5 minutes)
+2. Ensure choke (starter) is fully OFF
+3. Set mixture screw to 1.5 turns open
+4. Adjust idle speed to keep engine running
+5. Slowly adjust mixture screw:
+   - Find the smoothest engine sound
+   - Stop when RPM peaks
+6. Reset idle speed
+
+---
+
+## Quick Diagnostic Trick (10 seconds)
+
+With engine running:
+
+1. Remove air filter
+2. Look inside carburetor
+
+### Normal:
+- No fuel dripping
+
+### Problem:
+- Fuel dripping or wet venturi
+
+This indicates:
+- float level too high
+- needle valve failure
+- overly rich mixture
+
+---
+
+## Spark Plug Reading
+
+### Ideal color:
+- Light brown / tan
+
+### Black (dry):
+- Too rich (too much fuel)
+
+### Black (wet):
+- Fuel flooding or weak ignition
+
+### White:
+- Too lean (dangerous)
+
+---
+
+## Common Problems and Solutions
+
+### 1. Black smoke from exhaust
+**Cause:**
+- rich mixture
+- choke not fully open
+- incorrect jetting
+
+**Fix:**
+- check choke cable
+- reset mixture screw
+- verify jets
+
+---
+
+### 2. Strong fuel smell
+**Cause:**
+- leaking carburetor
+- faulty needle valve
+- high float level
+
+**Fix:**
+- replace needle valve
+- check float height (~7 mm)
+- install rebuild kit
+
+---
+
+### 3. Engine runs rough at idle
+**Cause:**
+- incorrect mixture
+- air leak
+- valve clearance
+
+**Fix:**
+- adjust mixture screw
+- check carb base gasket
+- adjust valves:
+  - intake: 0.15 mm
+  - exhaust: 0.20 mm
+
+---
+
+### 4. Hard starting
+**Cause:**
+- weak ignition
+- incorrect timing
+- dirty carburetor
+
+**Fix:**
+- check spark plugs
+- set timing
+- clean carb
+
+---
+
+### 5. Engine feels weak
+**Cause:**
+- retarded ignition
+- clogged jets
+- exhaust restriction
+
+**Fix:**
+- advance ignition slightly
+- clean carb jets
+- check exhaust
+
+---
+
+## Ignition Adjustment (Basic Method)
+
+1. Loosen distributor clamp
+2. Rotate distributor slightly
+3. Find point where engine runs smoothest
+4. Tighten clamp
+
+---
+
+## Maintenance Tips
+
+- Clean carburetor every 1–2 years
+- Replace fuel lines regularly
+- Check valve clearance every 5,000 km
+- Keep ignition system in good condition
+- Use fresh fuel
+
+---
+
+## Important Do NOT Touch
+
+- Throttle plate screws
+- Factory-set linkage screws
+- Float adjustment (unless necessary)
+
+---
+
+## Recommended Upgrades
+
+- Electronic ignition (reliability)
+- Weber 28 carburetor (better response)
+- Sport exhaust (mild performance)
+
+---
+
+## Pro Tips (Old Mechanics Tricks)
+
+- Always tune engine warm
+- Adjust ignition BEFORE carburetor
+- Slightly richer is safer than too lean
+- If in doubt: check spark plugs
+

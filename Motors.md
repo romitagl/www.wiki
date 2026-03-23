@@ -18,6 +18,7 @@ Stay up to date with trade shows, rallies, and motorsport events.
 
 - Resource hub: [[FIAT-500-L]]
 - Maintenance: [[FIAT-500-L-Maintenance]]
+- Workshop manual: [[FIAT-500-L-Workshop-Manual]]
 - Diagnostics: [[FIAT-500-L-Diagnostics]]
 - Preservation: [[FIAT-500-L-Preservation]]
 - Carburetion: [[FIAT-500-L-Carburetion]]

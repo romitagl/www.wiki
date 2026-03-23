@@ -136,6 +136,54 @@ Return to the hub: [[FIAT-500-L]]
 5. only then fine-tune carburetion and idle
 6. always finish with a short road test
 
+## Step-By-Step Tune-Up Session
+
+### Italiano
+
+1. Lavora con auto ferma, ambiente ventilato e motore freddo per i controlli iniziali.
+2. Controlla perdite, tubi benzina, stato cavi e fissaggi evidenti.
+3. Verifica il gioco valvole secondo il manuale corretto per il motore installato.
+4. Passa all'accensione: puntine, cablaggio, calotta, rotore, bobina e masse.
+5. Imposta l'anticipo con metodo, senza toccare ancora il carburatore.
+6. Solo a questo punto porta il motore in temperatura e regola minimo e miscela se serve.
+7. Chiudi sempre con una prova su strada breve e una nuova ispezione per perdite o odori.
+
+### English
+
+1. Work with the car stationary, in a ventilated area, and with the engine cold for the initial checks.
+2. Inspect for leaks, fuel hoses, cable condition, and obvious loose fittings.
+3. Verify valve clearance to the correct manual for the installed engine.
+4. Move to ignition: points, wiring, cap, rotor, coil, and grounds.
+5. Set timing methodically, without touching the carburetor yet.
+6. Only then warm the engine fully and adjust idle and mixture if needed.
+7. Always finish with a short road test and one more inspection for leaks or smells.
+
+## Recommissioning After Storage
+
+### Italiano
+
+Procedura base consigliata prima di rimettere in strada una 500 rimasta ferma:
+
+1. Non tentare l'avviamento subito.
+2. Controlla tubi benzina, fascette, batteria, morsetti e masse.
+3. Ispeziona pneumatici, livello olio, perdite e vano motore.
+4. Verifica che acceleratore, aria, frizione e freni si muovano liberi.
+5. Prova scintilla e arrivo carburante con metodo.
+6. Avvia solo dopo questi controlli e tieni l'estintore a portata.
+7. Prima di usarla normalmente, esegui una prova breve e rivaluta freni, odori e temperatura.
+
+### English
+
+Recommended baseline procedure before returning a long-stored 500 to the road:
+
+1. Do not try to start it immediately.
+2. Check fuel hoses, clamps, battery, terminals, and grounds.
+3. Inspect tires, oil level, leaks, and the engine bay.
+4. Verify that throttle, choke, clutch, and brakes move freely.
+5. Test spark and fuel delivery methodically.
+6. Start it only after those checks and keep an extinguisher nearby.
+7. Before regular use, do a short test drive and reassess brakes, smells, and temperature.
+
 ## Practical Reminders
 
 ### Italiano
@@ -144,6 +192,8 @@ Return to the hub: [[FIAT-500-L]]
 - leggere la candela aiuta a non regolare alla cieca
 - non inseguire il carburatore se prima non hai verificato accensione e masse
 - tieni un log con ricambi, regolazioni e date
+- segna sempre il punto di partenza prima di cambiare una regolazione
+- se un lavoro non migliora il comportamento, fermati e rivedi la diagnosi
 
 ### English
 
@@ -151,6 +201,8 @@ Return to the hub: [[FIAT-500-L]]
 - spark plug reading helps you avoid tuning blindly
 - do not chase the carburetor before checking ignition and grounds
 - keep a log of parts, settings, and dates
+- always note the starting position before changing an adjustment
+- if a job does not improve the behavior, stop and revisit the diagnosis
 
 ## Related Pages
 

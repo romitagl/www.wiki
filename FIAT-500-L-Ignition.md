@@ -28,6 +28,12 @@ Return to the hub: [[FIAT-500-L]]
 - bobina e comportamento a caldo
 - massa telaio e morsetti batteria
 
+### Procedura rapida
+
+1. Controlla prima morsetti e masse.
+2. Verifica poi puntine, calotta, rotore e cavi.
+3. Solo dopo sospetta bobina o componenti piu costosi.
+
 ### English
 
 - condition of the points
@@ -35,6 +41,12 @@ Return to the hub: [[FIAT-500-L]]
 - leads and connections
 - coil behavior when hot
 - chassis ground and battery terminals
+
+### Quick procedure
+
+1. Check terminals and grounds first.
+2. Then verify points, cap, rotor, and leads.
+3. Only after that suspect the coil or more expensive parts.
 
 ## Timing Workflow
 
@@ -51,6 +63,24 @@ Return to the hub: [[FIAT-500-L]]
 2. inspect the points and their wear
 3. set the correct timing
 4. only then refine idle
+
+## Step-By-Step Points Service
+
+### Italiano
+
+1. Lavora con batteria in sicurezza e zona pulita.
+2. Apri spinterogeno e osserva usura, ossido o tracce di bruciatura.
+3. Se sostituisci le puntine, controlla anche condensatore, cavo interno e morsetti.
+4. Regola le puntine secondo il manuale corretto.
+5. Rimonta con ordine e ricontrolla l'anticipo prima di toccare il carburatore.
+
+### English
+
+1. Work with the battery handled safely and the area kept clean.
+2. Open the distributor and look for wear, corrosion, or burning marks.
+3. If you replace the points, inspect the condenser, internal lead, and terminals as well.
+4. Set the points to the correct manual specification.
+5. Reassemble neatly and re-check timing before touching the carburetor.
 
 ## Engine And Ignition Matrix
 
@@ -105,6 +135,26 @@ Use this table to avoid mixing parts and expectations across the F, L, and R fam
 - flat performance
 - confused running
 - more sensitivity to heat
+
+## Hot Failure Workflow
+
+### Italiano
+
+Se il motore peggiora a caldo:
+
+1. Non toccare subito il carburatore.
+2. Controlla se la scintilla peggiora con temperatura.
+3. Valuta bobina, condensatore, masse e morsetti.
+4. Solo dopo torna a ragionare su miscela o alimentazione.
+
+### English
+
+If the engine worsens hot:
+
+1. Do not touch the carburetor first.
+2. Check whether spark quality falls off with temperature.
+3. Assess the coil, condenser, grounds, and terminals.
+4. Only then return to fuel mixture or delivery as suspects.
 
 ## Reliability Upgrades
 

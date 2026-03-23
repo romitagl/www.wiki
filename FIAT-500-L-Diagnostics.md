@@ -42,6 +42,14 @@ When the car will not start, begin with four questions:
 - arrivo carburante
 - candela
 
+**Procedura ordinata**
+
+1. Verifica prima la velocita di avviamento.
+2. Se il motorino gira piano, resta sul lato batteria, cavi e masse.
+3. Se il motorino gira bene, controlla scintilla e stato candela.
+4. Solo dopo passa all'arrivo carburante e al comportamento del carburatore.
+5. Se la candela e bagnata, pensa a eccesso benzina o scintilla debole prima di smontare altro.
+
 ### English
 
 **Symptoms**
@@ -57,6 +65,14 @@ When the car will not start, begin with four questions:
 - spark
 - fuel delivery
 - spark plug
+
+**Orderly procedure**
+
+1. Check cranking speed first.
+2. If the starter turns slowly, stay on the battery, cables, and grounds side of the diagnosis.
+3. If cranking speed is good, check spark and plug condition.
+4. Only then move to fuel delivery and carburetor behavior.
+5. If the plug is wet, think excess fuel or weak spark before dismantling anything else.
 
 ## Rough Idle Or Hesitation
 
@@ -141,6 +157,13 @@ When the car will not start, begin with four questions:
 - regolatore e cablaggi
 - stato generale del sistema elettrico
 
+**Procedura ordinata**
+
+1. Parti da morsetti e massa telaio.
+2. Cerca prima ossido, allentamenti e cavi caldi o sospetti.
+3. Solo dopo valuta regolatore, cablaggio e componenti di carica.
+4. Non sostituire regolatore o altri componenti se i collegamenti di base non sono perfetti.
+
 ### English
 
 **Symptoms**
@@ -155,6 +178,13 @@ When the car will not start, begin with four questions:
 - chassis ground
 - regulator and wiring
 - general electrical system condition
+
+**Orderly procedure**
+
+1. Start at the battery terminals and chassis ground.
+2. Look first for corrosion, looseness, and warm or suspicious cables.
+3. Only then assess the regulator, wiring, and charging components.
+4. Do not replace the regulator or other parts if the basic connections are not perfect yet.
 
 ## Overheating Or Hot Smell
 
@@ -205,6 +235,13 @@ When the car will not start, begin with four questions:
 - ganasce
 - perdite o componenti fermi da tempo
 
+**Procedura ordinata**
+
+1. Non dare per scontato che sia solo una registrazione.
+2. Controlla se l'auto e ferma da molto tempo o se il difetto e apparso dopo sosta lunga.
+3. Verifica cavi, movimento meccanico e usura ganasce.
+4. Cerca perdite e componenti che non tornano liberi.
+
 ### English
 
 **Symptoms**
@@ -219,6 +256,13 @@ When the car will not start, begin with four questions:
 - cables
 - brake shoes
 - leaks or parts left unused too long
+
+**Orderly procedure**
+
+1. Do not assume it is only an adjustment issue.
+2. Ask whether the car has sat unused for a long time or the fault appeared after storage.
+3. Check cables, mechanical movement, and shoe wear.
+4. Look for leaks and parts that are not returning freely.
 
 ## Reading The Spark Plug
 
@@ -251,6 +295,26 @@ When the car will not start, begin with four questions:
 - note your starting point
 - do not alter mixture, timing, and linkage settings all at once
 - if the symptom worsens, return to the last known-good setting
+
+## Fast Workshop Triage
+
+### Italiano
+
+| Sintomo dominante | Prima area da controllare | Errore da evitare |
+| --- | --- | --- |
+| non parte | batteria, massa, scintilla | smontare subito il carburatore |
+| parte ma strattona | accensione e alimentazione di base | cambiare getti senza metodo |
+| odore forte di benzina | perdite, spillo, livello vaschetta | continuare a usarla normalmente |
+| luci fioche | morsetti e masse | comprare subito un regolatore |
+
+### English
+
+| Dominant symptom | First area to inspect | Mistake to avoid |
+| --- | --- | --- |
+| will not start | battery, ground, spark | dismantling the carburetor immediately |
+| starts but jerks | ignition and basic fuel delivery | changing jets without method |
+| strong fuel smell | leaks, needle valve, float-bowl level | continuing to use the car normally |
+| dim lights | terminals and grounds | buying a regulator immediately |
 
 ## Related Pages
 

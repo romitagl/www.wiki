@@ -36,6 +36,60 @@ Return to the hub: [[FIAT-500-L]]
 - make sure the engine is fully warm
 - know exactly which carburetor is fitted
 
+## Carburetor Parts Identification
+
+### Italiano
+
+Prima di ordinare ricambi o iniziare una revisione, identifica con chiarezza:
+
+- sigla esatta del carburatore sul corpo
+- coperchio superiore e stato delle viti
+- galleggiante e perno
+- spillo valvola
+- getto massimo
+- getto minimo
+- correttore aria ed emulsionatore, se presenti nella configurazione
+- vite miscela e vite minimo
+
+### English
+
+Before ordering parts or starting a rebuild, identify clearly:
+
+- the exact carburetor stamping on the body
+- top cover and screw condition
+- float and float pin
+- needle valve
+- main jet
+- idle jet
+- air corrector and emulsion tube where applicable
+- mixture screw and idle-speed screw
+
+## Where The Carburetor Parts Are
+
+### Italiano
+
+Per un proprietario non esperto, sapere dov e ogni pezzo conta quanto sapere il nome.
+
+- ingresso benzina: punto dove il tubo entra nel carburatore
+- coperchio superiore: parte alta del carburatore, da cui si accede a galleggiante e spillo
+- venturi: zona interna visibile togliendo il filtro aria
+- vite miscela: vite dedicata alla regolazione del minimo miscela
+- vite minimo: vite che determina l'apertura minima al minimo
+- getti: componenti interni, da toccare solo se sai esattamente cosa stai estraendo
+- basetta o distanziale: tra carburatore e collettore, importante per tenuta e isolamento termico
+
+### English
+
+For a non-expert owner, knowing where each part is matters almost as much as knowing its name.
+
+- fuel inlet: where the hose enters the carburetor
+- top cover: upper section of the carburetor, where the float and needle valve live
+- venturi: inner throat visible with the air filter removed
+- mixture screw: the screw used to trim idle mixture
+- idle-speed screw: the screw that sets minimum throttle opening at idle
+- jets: internal pieces that should only be touched if you know exactly what you are removing
+- spacer or thermal block: between carburetor and manifold, important for sealing and heat isolation
+
 ## Baseline Method
 
 ### Italiano
@@ -125,6 +179,78 @@ Practical difference between the 26 IMB 4 and 26 IMB 10:
 - for most owners, the first job is simply recognizing that both belong to the correct F/L family
 - before changing jets or carb bodies, verify the actual stamped carb type
 - do not order parts assuming every 26 IMB is the same
+
+## Before You Open A Weber 26
+
+### Italiano
+
+Fermati e controlla prima queste cose:
+
+1. il comando aria rientra tutto
+2. il motore ha scintilla buona
+3. il tubo benzina e sano
+4. il carburatore e davvero il pezzo da sospettare
+
+Se una di queste quattro basi manca, aprire il carburatore troppo presto spesso peggiora il lavoro.
+
+### English
+
+Stop and verify these points first:
+
+1. the choke returns fully
+2. the engine has healthy spark
+3. the fuel hose is sound
+4. the carburetor is actually the correct suspect
+
+If one of those four foundations is missing, opening the carburetor too early often makes the job worse.
+
+## Step-By-Step Idle Adjustment
+
+### Italiano
+
+1. Verifica prima valvole e accensione.
+2. Scalda il motore completamente.
+3. Assicurati che l'aria sia tutta disinserita.
+4. Parti da una regolazione base nota della vite miscela.
+5. Regola il minimo quel tanto che basta per tenere acceso il motore.
+6. Muovi la vite miscela lentamente fino al punto di funzionamento piu regolare.
+7. Ritocca il minimo e controlla che il motore riprenda senza vuoti evidenti.
+
+### English
+
+1. Verify valves and ignition first.
+2. Warm the engine fully.
+3. Make sure the choke is completely off.
+4. Start from a known baseline on the mixture screw.
+5. Set idle speed only high enough to keep the engine running.
+6. Move the mixture screw slowly until the engine runs at its smoothest point.
+7. Re-trim idle speed and confirm the engine picks up cleanly without obvious hesitation.
+
+## Step-By-Step Weber 26 Inspection Without Full Rebuild
+
+### Italiano
+
+Questa e la procedura giusta per chi vuole capire se il Weber 26 ha davvero bisogno di revisione.
+
+1. Controlla prima se fuori e asciutto oppure umido di benzina.
+2. Verifica fascette, tubo benzina e raccordo di ingresso.
+3. Togli il filtro aria e osserva il venturi al minimo.
+4. Se il venturi resta asciutto e il motore gira regolare, non smontare solo per curiosita.
+5. Se vedi gocce, odore forte o avviamento caldo difficile, passa a sospetto spillo o livello vaschetta.
+6. Controlla le viti del coperchio solo se stai per aprire davvero il carburatore e hai guarnizioni corrette disponibili.
+7. Non mescolare getti o pezzi in una scatola: fotografa e organizza tutto prima.
+
+### English
+
+This is the right procedure for someone who wants to know whether the Weber 26 really needs a rebuild.
+
+1. First check whether the outside is dry or damp with fuel.
+2. Verify clamps, fuel hose, and the inlet union.
+3. Remove the air filter and observe the venturi at idle.
+4. If the venturi stays dry and the engine runs evenly, do not dismantle it out of curiosity.
+5. If you see drips, strong fuel smell, or difficult hot starts, move toward a needle-valve or bowl-level suspicion.
+6. Touch the top-cover screws only if you are genuinely ready to open the carburetor and already have the correct gaskets available.
+7. Do not mix jets or loose pieces in a box: photograph and organize everything first.
 
 ## Engine And Carb Matrix
 
@@ -218,6 +344,70 @@ This is a working-reference matrix for the 500 family closest to the 500 L. It d
 - strong smell after parking
 - difficult hot restart
 
+## Fuel Smell Workflow
+
+### Italiano
+
+1. Se senti benzina, fermati e non normalizzare il problema.
+2. Controlla subito tubi, fascette, pompa e raccordi.
+3. Se il vano motore e asciutto ma il venturi si bagna, pensa a spillo o livello vaschetta.
+4. Se il problema compare dopo la sosta, valuta trafilaggi e chiusura del carburatore.
+
+### English
+
+1. If you smell fuel, stop and do not normalize the problem.
+2. Check hoses, clamps, pump, and unions first.
+3. If the engine bay is dry but the venturi is wet, suspect the needle valve or float-bowl level.
+4. If the issue appears after parking, think about seepage and carburetor shut-off behavior.
+
+## When Not To Rebuild Yet
+
+### Italiano
+
+Non partire subito con il kit revisione se:
+
+- il problema sparisce correggendo fascette o tubo benzina
+- la scintilla era scarsa e il carburatore era stato accusato ingiustamente
+- il difetto nasce solo a motore freddo o solo a motore molto caldo e non hai ancora escluso accensione
+
+### English
+
+Do not jump straight to a rebuild kit if:
+
+- the issue disappears after correcting clamps or the fuel hose
+- spark quality was poor and the carburetor had been blamed unfairly
+- the fault appears only cold or only very hot and you have not ruled out ignition yet
+
+## When A Rebuild Is Worth It
+
+### Italiano
+
+Una revisione ha senso quando:
+
+- il corpo e corretto ma sporco o trascurato
+- le viti e i coperchi sono ancora leggibili e recuperabili
+- hai sintomi ripetuti di trafilaggio, spillo o passaggi sporchi
+
+Meglio fermarsi e chiedere supporto specialistico quando:
+
+- il corpo e stato forato, piegato o modificato male
+- mancano particolari chiave e non sai cosa e corretto
+- stai tentando di correggere un difetto nato altrove, per esempio da accensione o tenuta motore
+
+### English
+
+A rebuild makes sense when:
+
+- the carb body is correct but dirty or neglected
+- the screws and covers are still recoverable
+- you have repeated seepage, needle-valve, or dirty-passage symptoms
+
+It is better to stop and get specialist help when:
+
+- the carb body has been drilled, bent, or modified badly
+- key parts are missing and you do not know what is correct
+- you are trying to fix a fault that actually started elsewhere, for example in ignition or engine condition
+
 ## What Not To Touch Without Reason
 
 ### Italiano
@@ -270,10 +460,14 @@ This is a working-reference matrix for the 500 family closest to the 500 L. It d
 
 ### Italiano
 
-- Manuali e schemi: https://www.500line.it/pages/manuali-d-uso-e-manutenzione-fiat-500
-- Manuali officina in inglese: https://autobellaparts.com/en-us/blogs/classic-fiat-500-blog/classic-fiat-500-workshop-manual
+- Manuale originale FIAT 500 F/L in PDF: [Apri il PDF](assets/pdf/Manuale_Originale_Fiat_500_F_e_L_Guida_all_Uso_e_alla_Manutenzione_Fornito_da_500line.pdf)
+- Manuali d'uso e manutenzione Fiat 500: https://www.500line.it/pages/manuali-d-uso-e-manutenzione-fiat-500
+- Schemi elettrici Fiat 500: https://www.500line.it/pages/schemi-elettrici-per-fiat-500
+- Ricambi e kit Weber 26 per 500 F/L: https://www.500line.it/products/kit-revisione-carburatore-fiat-500-f-l-26-imb-10-epoca-alta-qualita-asi
 
 ### English
 
-- Manuals and diagrams: https://www.500line.it/pages/manuali-d-uso-e-manutenzione-fiat-500
 - English workshop manuals: https://autobellaparts.com/en-us/blogs/classic-fiat-500-blog/classic-fiat-500-workshop-manual
+- Weber 26 rebuild kit reference: https://autobellaparts.com/products/classic-fiat-500-complete-overhaul-restoration-repair-kit-weber-26-imb-brand-new
+- Fiat 500 L wiring diagram in English: https://www.500line.it/en/pages/schema-elettrico-fiat-500-l
+- Original Italian FIAT 500 F/L owner manual PDF: [Open the PDF](assets/pdf/Manuale_Originale_Fiat_500_F_e_L_Guida_all_Uso_e_alla_Manutenzione_Fornito_da_500line.pdf)

@@ -5,6 +5,7 @@ The home base for a historic FIAT 500 L owner who wants to move from basic confi
 Use it as the map into the deeper guides:
 
 - [[FIAT-500-L-Maintenance]]
+- [[FIAT-500-L-Workshop-Manual]]
 - [[FIAT-500-L-Diagnostics]]
 - [[FIAT-500-L-Preservation]]
 - [[FIAT-500-L-Carburetion]]
@@ -120,6 +121,7 @@ The Fiat 500 family holds a major place in post-war Italian mobility. The car co
 ### Italiano
 
 - Parti da [[FIAT-500-L-Maintenance]] per ritmo di manutenzione, ordine di officina e controlli rapidi.
+- Tieni [[FIAT-500-L-Workshop-Manual]] come pagina pratica principale quando devi mettere davvero le mani sulla macchina.
 - Apri [[FIAT-500-L-Diagnostics]] quando l'auto mostra un sintomo e vuoi una prima lettura ordinata.
 - Usa [[FIAT-500-L-Preservation]] per conservazione, originalita, rimessaggio e strategia ricambi.
 - Scendi in [[FIAT-500-L-Carburetion]] quando devi lavorare sul Weber con metodo.
@@ -131,6 +133,7 @@ The Fiat 500 family holds a major place in post-war Italian mobility. The car co
 ### English
 
 - Start with [[FIAT-500-L-Maintenance]] for service rhythm, workshop order, and quick checks.
+- Keep [[FIAT-500-L-Workshop-Manual]] open as the main practical page when you actually need to work on the car.
 - Open [[FIAT-500-L-Diagnostics]] when the car shows a symptom and you want a disciplined first-pass diagnosis.
 - Use [[FIAT-500-L-Preservation]] for originality, storage, preservation, and parts strategy.
 - Go deeper into [[FIAT-500-L-Carburetion]] when you need to work on the Weber methodically.
@@ -139,10 +142,33 @@ The Fiat 500 family holds a major place in post-war Italian mobility. The car co
 - Use [[FIAT-500-L-Buying-Inspection]] when you are evaluating a car to buy.
 - Keep [[FIAT-500-L-Parts-and-Tooling]] close for parts strategy, tools, and roadside kit planning.
 
+## Use This Library By Job
+
+### Italiano
+
+| Se devi fare questo | Apri prima | Poi |
+| --- | --- | --- |
+| Rimettere in moto un auto ferma | [[FIAT-500-L-Maintenance]] | [[FIAT-500-L-Diagnostics]] |
+| Capire se il problema e carburazione o accensione | [[FIAT-500-L-Diagnostics]] | [[FIAT-500-L-Carburetion]], [[FIAT-500-L-Ignition]] |
+| Verificare se il Weber montato ha senso | [[FIAT-500-L-Carburetion]] | [[FIAT-500-L-Originality-Checks]] |
+| Valutare una 500 L da comprare | [[FIAT-500-L-Buying-Inspection]] | [[FIAT-500-L-Originality-Checks]], [[FIAT-500-L-Preservation]] |
+| Organizzare ricambi e attrezzi | [[FIAT-500-L-Parts-and-Tooling]] | [[FIAT-500-L-Maintenance]] |
+
+### English
+
+| If you need to do this | Open first | Then |
+| --- | --- | --- |
+| Recommission a long-stored car | [[FIAT-500-L-Maintenance]] | [[FIAT-500-L-Diagnostics]] |
+| Work out whether the fault is carburetion or ignition | [[FIAT-500-L-Diagnostics]] | [[FIAT-500-L-Carburetion]], [[FIAT-500-L-Ignition]] |
+| Check whether the fitted Weber makes sense | [[FIAT-500-L-Carburetion]] | [[FIAT-500-L-Originality-Checks]] |
+| Evaluate a 500 L before buying | [[FIAT-500-L-Buying-Inspection]] | [[FIAT-500-L-Originality-Checks]], [[FIAT-500-L-Preservation]] |
+| Organize parts and tools properly | [[FIAT-500-L-Parts-and-Tooling]] | [[FIAT-500-L-Maintenance]] |
+
 ## Specialist Pages
 
 ### Italiano
 
+- [[FIAT-500-L-Workshop-Manual]]: procedure passo passo per avviamento difficile, odore benzina, ricarica debole, surriscaldamento e frenata.
 - [[FIAT-500-L-Carburetion]]: sintomi miscela, controlli Weber, errori comuni e cose da non toccare.
 - [[FIAT-500-L-Ignition]]: ordine di verifica, anticipo, puntine, scintilla e upgrade discreti.
 - [[FIAT-500-L-Originality-Checks]]: dettagli da osservare prima di restaurare o correggere modifiche.
@@ -151,6 +177,7 @@ The Fiat 500 family holds a major place in post-war Italian mobility. The car co
 
 ### English
 
+- [[FIAT-500-L-Workshop-Manual]]: step-by-step procedures for hard starting, fuel smell, weak charging, hot running, and braking faults.
 - [[FIAT-500-L-Carburetion]]: mixture symptoms, Weber checks, common mistakes, and what not to touch.
 - [[FIAT-500-L-Ignition]]: verification order, timing, points, spark quality, and discreet upgrades.
 - [[FIAT-500-L-Originality-Checks]]: what to inspect before restoring or undoing previous modifications.
@@ -161,16 +188,20 @@ The Fiat 500 family holds a major place in post-war Italian mobility. The car co
 
 ### Italiano
 
+- Manuale originale FIAT 500 F/L in PDF: [Apri il PDF](assets/pdf/Manuale_Originale_Fiat_500_F_e_L_Guida_all_Uso_e_alla_Manutenzione_Fornito_da_500line.pdf)
 - Club e mondo 500: https://www.500clubitalia.it/
 - Museo e contesto storico: https://www.500clubitalia.it/museo/
 - Manuali d'uso e schemi: https://www.500line.it/pages/manuali-d-uso-e-manutenzione-fiat-500
-- Manuali officina in inglese: https://autobellaparts.com/en-us/blogs/classic-fiat-500-blog/classic-fiat-500-workshop-manual
+- Schemi elettrici Fiat 500: https://www.500line.it/pages/schemi-elettrici-per-fiat-500
 
 ### English
 
+- English workshop manual entry point: https://autobellaparts.com/en-us/blogs/classic-fiat-500-blog/classic-fiat-500-workshop-manual
+- Fiat 500 L technical features in English: https://www.500line.it/en/pages/modelli-fiat
+- Fiat 500 L wiring diagram in English: https://www.500line.it/en/pages/schema-elettrico-fiat-500-l
+- Original Italian FIAT 500 F/L owner manual PDF: [Open the PDF](assets/pdf/Manuale_Originale_Fiat_500_F_e_L_Guida_all_Uso_e_alla_Manutenzione_Fornito_da_500line.pdf)
 - Club and wider 500 community: https://www.500clubitalia.it/
 - Museum and historical context: https://www.500clubitalia.it/museo/
-- Owner manuals and diagrams: https://www.500line.it/pages/manuali-d-uso-e-manutenzione-fiat-500
 - English workshop manuals: https://autobellaparts.com/en-us/blogs/classic-fiat-500-blog/classic-fiat-500-workshop-manual
 
 ## Notes

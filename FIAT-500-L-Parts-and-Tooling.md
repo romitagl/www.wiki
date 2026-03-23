@@ -11,12 +11,14 @@ Return to the hub: [[FIAT-500-L]]
 - comprare solo dopo avere identificato bene versione e configurazione
 - preferire fornitori coerenti con il mondo 500
 - non buttare subito i pezzi originali smontati se sono recuperabili
+- confrontare sempre il ricambio con il pezzo smontato prima del montaggio finale
 
 ### English
 
 - buy only after identifying the version and configuration correctly
 - prefer suppliers that know the 500 world
 - do not discard removed original parts too quickly if they are recoverable
+- always compare the new part with the removed one before final fitting
 
 ## Useful Supplier Types
 
@@ -60,6 +62,7 @@ Return to the hub: [[FIAT-500-L]]
 - chiave candela
 - lampada o torcia affidabile
 - contenitori e etichette per non perdere minuteria
+- stracci puliti, detergente leggero e un piano di appoggio ordinato
 
 ### English
 
@@ -67,6 +70,7 @@ Return to the hub: [[FIAT-500-L]]
 - spark plug wrench
 - reliable lamp or torch
 - trays and labels so small hardware does not get lost
+- clean rags, mild cleaner, and an orderly work surface
 
 ## Roadside Kit
 
@@ -92,11 +96,45 @@ Return to the hub: [[FIAT-500-L]]
 - conserva foto e configurazioni prima di smontare
 - tieni un piccolo inventario dei ricambi di emergenza
 
+### Procedura consigliata
+
+1. Fotografa prima di smontare.
+2. Etichetta viti, cavi e particolari.
+3. Segna cosa hai trovato, cosa hai sostituito e perche.
+4. Conserva in una busta separata i pezzi rimossi ma ancora leggibili.
+
 ### English
 
 - note the part numbers that have worked well
 - keep photos of configurations before disassembly
 - maintain a small inventory of emergency spares
+
+### Recommended procedure
+
+1. Photograph before disassembly.
+2. Label screws, leads, and small parts.
+3. Note what you found, what you replaced, and why.
+4. Keep removed but still readable parts in a separate bag or box.
+
+## Common Parts Families
+
+### Italiano
+
+| Area | Ricambi che confondono spesso | Cosa verificare |
+| --- | --- | --- |
+| Carburatore | kit revisione, getti, spillo, guarnizioni | sigla esatta del Weber montato |
+| Accensione | puntine, condensatore, calotta, rotore | tipo spinterogeno e stato componenti rimossi |
+| Alimentazione | tubo benzina, fascette, pompa | diametro, percorso e sicurezza del montaggio |
+| Freni | ganasce, registri, cavi | versione auto e stato reale del sistema esistente |
+
+### English
+
+| Area | Parts that often get mixed up | What to verify |
+| --- | --- | --- |
+| Carburetor | rebuild kits, jets, needle valve, gaskets | exact Weber type fitted |
+| Ignition | points, condenser, cap, rotor | distributor type and condition of removed parts |
+| Fuel system | fuel hose, clamps, pump | diameter, routing, and installation safety |
+| Brakes | shoes, adjusters, cables | car version and real condition of the existing system |
 
 ## Useful References
 

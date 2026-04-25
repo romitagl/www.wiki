@@ -54,11 +54,17 @@
 > If you have 10 engineers, half the output can be attributed to 3 of them.
 > Out of 100 engineers, 10 will generate an output similar to that of the other 90. - Price's law #productivity #teams
 
+> The Ringelmann Effect - Individual productivity decreases as group size increases.
+
 > The tendency for individual members of a group to become increasingly less productive as the size of their group increases. - Ringelmann effect #productivity #teams
 
 > Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps. #simplicity #engineering
 
 ## Life
+
+> Dunning-Kruger Effect - The less you know about something, the more confident you tend to be.
+
+> Hanlon's Razor - Never attribute to malice that which is adequately explained by stupidity or carelessness.
 
 > The secret to success is consistency, not intensity - consistency beats intensity every time. #success #consistency
 
@@ -166,6 +172,8 @@
 > Praise in public, coach in private, act always. #leadership #feedback
 
 ## Work
+
+> Sunk Cost Fallacy - Sticking with a choice because you've invested time or energy in it, even when walking away helps you.
 
 > A bad system will beat a good person every time. - W. Edwards Deming #systems #management
 

@@ -111,6 +111,8 @@
 
 > Your life is the byproduct of your most dominant thoughts, feeling and actions. #life
 
+> My goal is to build a life I don't need a vacation from. - Rob Hill #life
+
 > Weak people chase pleasure, strong people chase purpose. #purpose
 
 > It's easier to avoid the dragon than to slay it. #wisdom

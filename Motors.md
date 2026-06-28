@@ -89,6 +89,7 @@ Practical reminder:
 
 - Vespa spares/mods: https://www.marcorover.com
 - Vespa accessories: https://scootervintage.it/
+- Custom Leather: https://csracinggear.it
 
 ## Courses
 

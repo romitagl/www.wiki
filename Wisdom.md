@@ -1,5 +1,7 @@
 ## Developer Facts
 
+> Time finds all bugs. But we can get ahead of time. - Gian Luigi Romita
+
 > A clever person solves a problem. A wise person avoids it. - Albert Einstein #wisdom #problemsolving
 
 > Everything should be made as simple as possible, but no simpler. - Albert Einstein #simplicity #wisdom

@@ -141,3 +141,4 @@ Practical reminder:
 ## Other resources
 
 - 3D print motorbike: https://www.pantheondesign.com
+- Mini electric cars: https://endofstaystudio.com

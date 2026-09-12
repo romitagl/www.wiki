@@ -205,12 +205,4 @@
 
 * Puter - Advanced, open-source internet operating system that runs in the browser. https://github.com/HeyPuter/puter #os #browser
 
-* Axiom - Browser-based No Code Automation platform. https://axiom.ai/ #nocode #automation
-
-* ExplainPaper - AI-powered tool to better understand academic papers. https://www.explainpaper.com/ #research #learning
-
-* Meta Imagine - Meta's AI-powered online image generator. https://imagine.meta.com #image #ai
-
-* Codeium - Free Copilot alternative for code assistance. https://codeium.com #coding #ai
-
-* Perplexity AI - AI-powered search engine with real-time answers. https://www.perplexity.ai #ai #search
+* openscreen - Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. https://github.com/getopenscreen/openscreen #screen #recording

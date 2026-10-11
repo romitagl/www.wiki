@@ -14,18 +14,10 @@ Stay up to date with trade shows, rallies, and motorsport events.
 
 #### FIAT 500
 
- A dedicated FIAT 500 L resource hub with routed pages for maintenance, diagnostics, preservation, carburetion, ignition, originality checks, buying inspection, and parts/tooling.
+Practical guidance for classic Fiat 500 L owners: maintenance, troubleshooting, workshop procedures and buying checks.
 
-- Resource hub: [[FIAT-500-L]]
-- Maintenance: [[FIAT-500-L-Maintenance]]
-- Workshop manual: [[FIAT-500-L-Workshop-Manual]]
-- Diagnostics: [[FIAT-500-L-Diagnostics]]
-- Preservation: [[FIAT-500-L-Preservation]]
-- Carburetion: [[FIAT-500-L-Carburetion]]
-- Ignition: [[FIAT-500-L-Ignition]]
-- Originality checks: [[FIAT-500-L-Originality-Checks]]
-- Buying inspection: [[FIAT-500-L-Buying-Inspection]]
-- Parts and tooling: [[FIAT-500-L-Parts-and-Tooling]]
+- Owner guide: [English](https://romitagl.com/fiat500l-wiki.html) · [Italiano](https://romitagl.com/fiat500l-wiki-it.html)
+
 - Club: https://www.500clubitalia.it
 - Museum: https://www.500clubitalia.it/museo/
 - Manuals and diagrams: https://www.500line.it/pages/manuali-d-uso-e-manutenzione-fiat-500

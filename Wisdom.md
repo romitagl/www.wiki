@@ -212,3 +212,9 @@
 > If everything seems under control, you're just not going fast enough. – Mario Andretti #racing #risk
 
 > Straight roads are for fast cars, turns are for fast drivers. — Colin McRae #racing #skill
+
+## Finance
+
+> You only learn who has been swimming naked when the tide goes out. - Warren Buffett, writing to Berkshire shareholders in February 2008 as falling house prices exposed lenders who had taken on too much risk. #risk #finance #buffet
+
+
